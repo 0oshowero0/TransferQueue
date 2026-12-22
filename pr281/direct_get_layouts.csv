@@ -1,0 +1,421 @@
+case,layout,version,output_bytes,run,iteration,latency_ms,repacked_fields
+case1a_u_seq_128m,"Uniform, sequential",main,134217728,1,1,146.2327,4
+case1a_u_seq_128m,"Uniform, sequential",main,134217728,1,2,137.3259,4
+case1a_u_seq_128m,"Uniform, sequential",main,134217728,1,3,135.3029,4
+case1a_u_seq_128m,"Uniform, sequential",main,134217728,1,4,142.1606,4
+case1a_u_seq_128m,"Uniform, sequential",main,134217728,1,5,103.7228,4
+case1a_u_seq_128m,"Uniform, sequential",main,134217728,1,6,102.3587,4
+case1a_u_seq_128m,"Uniform, sequential",main,134217728,1,7,105.4962,4
+case1b_u_seq_16m,"Uniform, sequential",main,16777216,1,1,43.1767,4
+case1b_u_seq_16m,"Uniform, sequential",main,16777216,1,2,44.4658,4
+case1b_u_seq_16m,"Uniform, sequential",main,16777216,1,3,37.4836,4
+case1b_u_seq_16m,"Uniform, sequential",main,16777216,1,4,36.6631,4
+case1b_u_seq_16m,"Uniform, sequential",main,16777216,1,5,38.3126,4
+case1b_u_seq_16m,"Uniform, sequential",main,16777216,1,6,36.8011,4
+case1b_u_seq_16m,"Uniform, sequential",main,16777216,1,7,36.6561,4
+case2a_u_shuf_128m,"Uniform, shuffled",main,134217728,1,1,104.9937,4
+case2a_u_shuf_128m,"Uniform, shuffled",main,134217728,1,2,100.8497,4
+case2a_u_shuf_128m,"Uniform, shuffled",main,134217728,1,3,99.6949,4
+case2a_u_shuf_128m,"Uniform, shuffled",main,134217728,1,4,104.3125,4
+case2a_u_shuf_128m,"Uniform, shuffled",main,134217728,1,5,101.269,4
+case2a_u_shuf_128m,"Uniform, shuffled",main,134217728,1,6,105.4263,4
+case2a_u_shuf_128m,"Uniform, shuffled",main,134217728,1,7,101.6558,4
+case2b_u_shuf_16m,"Uniform, shuffled",main,16777216,1,1,43.7655,4
+case2b_u_shuf_16m,"Uniform, shuffled",main,16777216,1,2,43.4379,4
+case2b_u_shuf_16m,"Uniform, shuffled",main,16777216,1,3,42.4497,4
+case2b_u_shuf_16m,"Uniform, shuffled",main,16777216,1,4,45.7706,4
+case2b_u_shuf_16m,"Uniform, shuffled",main,16777216,1,5,44.0122,4
+case2b_u_shuf_16m,"Uniform, shuffled",main,16777216,1,6,43.5275,4
+case2b_u_shuf_16m,"Uniform, shuffled",main,16777216,1,7,42.3666,4
+case3a_r_seq_1k,"Ragged, sequential",main,16826288,1,1,45.174,4
+case3a_r_seq_1k,"Ragged, sequential",main,16826288,1,2,45.1778,4
+case3a_r_seq_1k,"Ragged, sequential",main,16826288,1,3,44.5974,4
+case3a_r_seq_1k,"Ragged, sequential",main,16826288,1,4,45.4597,4
+case3a_r_seq_1k,"Ragged, sequential",main,16826288,1,5,45.9885,4
+case3a_r_seq_1k,"Ragged, sequential",main,16826288,1,6,44.6778,4
+case3a_r_seq_1k,"Ragged, sequential",main,16826288,1,7,46.5571,4
+case3b_r_seq_4k,"Ragged, sequential",main,75489280,1,1,72.7514,4
+case3b_r_seq_4k,"Ragged, sequential",main,75489280,1,2,72.5159,4
+case3b_r_seq_4k,"Ragged, sequential",main,75489280,1,3,72.4681,4
+case3b_r_seq_4k,"Ragged, sequential",main,75489280,1,4,72.2829,4
+case3b_r_seq_4k,"Ragged, sequential",main,75489280,1,5,70.5306,4
+case3b_r_seq_4k,"Ragged, sequential",main,75489280,1,6,72.2486,4
+case3b_r_seq_4k,"Ragged, sequential",main,75489280,1,7,71.6366,4
+case4a_r_shuf_1k,"Ragged, shuffled",main,16826288,1,1,47.8464,4
+case4a_r_shuf_1k,"Ragged, shuffled",main,16826288,1,2,47.438,4
+case4a_r_shuf_1k,"Ragged, shuffled",main,16826288,1,3,46.9915,4
+case4a_r_shuf_1k,"Ragged, shuffled",main,16826288,1,4,46.7322,4
+case4a_r_shuf_1k,"Ragged, shuffled",main,16826288,1,5,48.5548,4
+case4a_r_shuf_1k,"Ragged, shuffled",main,16826288,1,6,45.9468,4
+case4a_r_shuf_1k,"Ragged, shuffled",main,16826288,1,7,46.1973,4
+case4b_r_shuf_4k,"Ragged, shuffled",main,75489280,1,1,74.2448,4
+case4b_r_shuf_4k,"Ragged, shuffled",main,75489280,1,2,70.7781,4
+case4b_r_shuf_4k,"Ragged, shuffled",main,75489280,1,3,74.0119,4
+case4b_r_shuf_4k,"Ragged, shuffled",main,75489280,1,4,73.6747,4
+case4b_r_shuf_4k,"Ragged, shuffled",main,75489280,1,5,74.7656,4
+case4b_r_shuf_4k,"Ragged, shuffled",main,75489280,1,6,74.9216,4
+case4b_r_shuf_4k,"Ragged, shuffled",main,75489280,1,7,71.7277,4
+case5_scalar_1d_seq,Scalar schema fallback,main,16384,1,1,19.7636,4
+case5_scalar_1d_seq,Scalar schema fallback,main,16384,1,2,19.496,4
+case5_scalar_1d_seq,Scalar schema fallback,main,16384,1,3,20.6802,4
+case5_scalar_1d_seq,Scalar schema fallback,main,16384,1,4,19.0605,4
+case5_scalar_1d_seq,Scalar schema fallback,main,16384,1,5,18.545,4
+case5_scalar_1d_seq,Scalar schema fallback,main,16384,1,6,19.2992,4
+case5_scalar_1d_seq,Scalar schema fallback,main,16384,1,7,19.6761,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",main,2684160,1,1,12.187,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",main,2684160,1,2,11.8385,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",main,2684160,1,3,14.6584,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",main,2684160,1,4,12.2827,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",main,2684160,1,5,12.8547,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",main,2684160,1,6,12.7489,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",main,2684160,1,7,11.9108,4
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",main,4229024,1,1,26.2624,4
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",main,4229024,1,2,25.7257,4
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",main,4229024,1,3,25.3757,4
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",main,4229024,1,4,24.4608,4
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",main,4229024,1,5,24.995,4
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",main,4229024,1,6,24.3551,4
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",main,4229024,1,7,24.5094,4
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",main,20528960,1,1,22.2374,4
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",main,20528960,1,2,22.315,4
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",main,20528960,1,3,23.7575,4
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",main,20528960,1,4,23.2349,4
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",main,20528960,1,5,22.8432,4
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",main,20528960,1,6,22.8235,4
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",main,20528960,1,7,23.2608,4
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",main,276946112,1,1,183.3567,4
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",main,276946112,1,2,185.8997,4
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",main,276946112,1,3,191.2449,4
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",main,276946112,1,4,185.8181,4
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",main,276946112,1,5,186.4508,4
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",main,276946112,1,6,188.0497,4
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",main,276946112,1,7,183.78,4
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",main,536870912,1,1,266.5137,4
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",main,536870912,1,2,256.8738,4
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",main,536870912,1,3,259.1035,4
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",main,536870912,1,4,256.9827,4
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",main,536870912,1,5,251.9064,4
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",main,536870912,1,6,264.107,4
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",main,536870912,1,7,259.1888,4
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",main,75489280,1,1,73.7989,4
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",main,75489280,1,2,74.4055,4
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",main,75489280,1,3,73.7894,4
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",main,75489280,1,4,74.3596,4
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",main,75489280,1,5,74.6482,4
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",main,75489280,1,6,73.7588,4
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",main,75489280,1,7,73.7987,4
+case1a_u_seq_128m,"Uniform, sequential",main,134217728,2,1,139.5101,4
+case1a_u_seq_128m,"Uniform, sequential",main,134217728,2,2,142.9166,4
+case1a_u_seq_128m,"Uniform, sequential",main,134217728,2,3,144.2528,4
+case1a_u_seq_128m,"Uniform, sequential",main,134217728,2,4,99.8663,4
+case1a_u_seq_128m,"Uniform, sequential",main,134217728,2,5,141.1224,4
+case1a_u_seq_128m,"Uniform, sequential",main,134217728,2,6,140.6584,4
+case1a_u_seq_128m,"Uniform, sequential",main,134217728,2,7,139.7884,4
+case1b_u_seq_16m,"Uniform, sequential",main,16777216,2,1,33.9875,4
+case1b_u_seq_16m,"Uniform, sequential",main,16777216,2,2,31.801,4
+case1b_u_seq_16m,"Uniform, sequential",main,16777216,2,3,35.5716,4
+case1b_u_seq_16m,"Uniform, sequential",main,16777216,2,4,34.8954,4
+case1b_u_seq_16m,"Uniform, sequential",main,16777216,2,5,35.4195,4
+case1b_u_seq_16m,"Uniform, sequential",main,16777216,2,6,34.8654,4
+case1b_u_seq_16m,"Uniform, sequential",main,16777216,2,7,30.9694,4
+case2a_u_shuf_128m,"Uniform, shuffled",main,134217728,2,1,102.9341,4
+case2a_u_shuf_128m,"Uniform, shuffled",main,134217728,2,2,105.5423,4
+case2a_u_shuf_128m,"Uniform, shuffled",main,134217728,2,3,104.1083,4
+case2a_u_shuf_128m,"Uniform, shuffled",main,134217728,2,4,106.7944,4
+case2a_u_shuf_128m,"Uniform, shuffled",main,134217728,2,5,104.3016,4
+case2a_u_shuf_128m,"Uniform, shuffled",main,134217728,2,6,104.9867,4
+case2a_u_shuf_128m,"Uniform, shuffled",main,134217728,2,7,105.9012,4
+case2b_u_shuf_16m,"Uniform, shuffled",main,16777216,2,1,38.35,4
+case2b_u_shuf_16m,"Uniform, shuffled",main,16777216,2,2,41.7971,4
+case2b_u_shuf_16m,"Uniform, shuffled",main,16777216,2,3,37.1323,4
+case2b_u_shuf_16m,"Uniform, shuffled",main,16777216,2,4,36.6283,4
+case2b_u_shuf_16m,"Uniform, shuffled",main,16777216,2,5,37.5089,4
+case2b_u_shuf_16m,"Uniform, shuffled",main,16777216,2,6,36.2381,4
+case2b_u_shuf_16m,"Uniform, shuffled",main,16777216,2,7,37.0891,4
+case3a_r_seq_1k,"Ragged, sequential",main,16826288,2,1,42.9693,4
+case3a_r_seq_1k,"Ragged, sequential",main,16826288,2,2,42.3854,4
+case3a_r_seq_1k,"Ragged, sequential",main,16826288,2,3,42.1093,4
+case3a_r_seq_1k,"Ragged, sequential",main,16826288,2,4,43.1695,4
+case3a_r_seq_1k,"Ragged, sequential",main,16826288,2,5,44.8404,4
+case3a_r_seq_1k,"Ragged, sequential",main,16826288,2,6,43.5502,4
+case3a_r_seq_1k,"Ragged, sequential",main,16826288,2,7,45.0253,4
+case3b_r_seq_4k,"Ragged, sequential",main,75489280,2,1,73.9339,4
+case3b_r_seq_4k,"Ragged, sequential",main,75489280,2,2,70.7658,4
+case3b_r_seq_4k,"Ragged, sequential",main,75489280,2,3,73.2285,4
+case3b_r_seq_4k,"Ragged, sequential",main,75489280,2,4,70.2005,4
+case3b_r_seq_4k,"Ragged, sequential",main,75489280,2,5,69.4612,4
+case3b_r_seq_4k,"Ragged, sequential",main,75489280,2,6,69.2777,4
+case3b_r_seq_4k,"Ragged, sequential",main,75489280,2,7,68.6721,4
+case4a_r_shuf_1k,"Ragged, shuffled",main,16826288,2,1,43.0189,4
+case4a_r_shuf_1k,"Ragged, shuffled",main,16826288,2,2,41.8042,4
+case4a_r_shuf_1k,"Ragged, shuffled",main,16826288,2,3,41.9708,4
+case4a_r_shuf_1k,"Ragged, shuffled",main,16826288,2,4,42.7237,4
+case4a_r_shuf_1k,"Ragged, shuffled",main,16826288,2,5,43.1762,4
+case4a_r_shuf_1k,"Ragged, shuffled",main,16826288,2,6,42.143,4
+case4a_r_shuf_1k,"Ragged, shuffled",main,16826288,2,7,41.9987,4
+case4b_r_shuf_4k,"Ragged, shuffled",main,75489280,2,1,68.8422,4
+case4b_r_shuf_4k,"Ragged, shuffled",main,75489280,2,2,67.1448,4
+case4b_r_shuf_4k,"Ragged, shuffled",main,75489280,2,3,66.492,4
+case4b_r_shuf_4k,"Ragged, shuffled",main,75489280,2,4,66.4758,4
+case4b_r_shuf_4k,"Ragged, shuffled",main,75489280,2,5,67.8411,4
+case4b_r_shuf_4k,"Ragged, shuffled",main,75489280,2,6,70.9077,4
+case4b_r_shuf_4k,"Ragged, shuffled",main,75489280,2,7,68.8458,4
+case5_scalar_1d_seq,Scalar schema fallback,main,16384,2,1,17.4463,4
+case5_scalar_1d_seq,Scalar schema fallback,main,16384,2,2,18.3317,4
+case5_scalar_1d_seq,Scalar schema fallback,main,16384,2,3,18.7583,4
+case5_scalar_1d_seq,Scalar schema fallback,main,16384,2,4,18.9541,4
+case5_scalar_1d_seq,Scalar schema fallback,main,16384,2,5,18.7133,4
+case5_scalar_1d_seq,Scalar schema fallback,main,16384,2,6,18.2823,4
+case5_scalar_1d_seq,Scalar schema fallback,main,16384,2,7,17.7282,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",main,2684160,2,1,11.7877,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",main,2684160,2,2,11.8979,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",main,2684160,2,3,11.6086,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",main,2684160,2,4,11.6906,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",main,2684160,2,5,11.9549,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",main,2684160,2,6,11.723,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",main,2684160,2,7,12.1441,4
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",main,4229024,2,1,26.1927,4
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",main,4229024,2,2,26.5838,4
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",main,4229024,2,3,25.7497,4
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",main,4229024,2,4,25.8262,4
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",main,4229024,2,5,25.4256,4
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",main,4229024,2,6,25.9476,4
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",main,4229024,2,7,27.1559,4
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",main,20528960,2,1,23.0737,4
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",main,20528960,2,2,23.8733,4
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",main,20528960,2,3,22.8946,4
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",main,20528960,2,4,23.4171,4
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",main,20528960,2,5,24.5928,4
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",main,20528960,2,6,24.1327,4
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",main,20528960,2,7,23.726,4
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",main,276946112,2,1,185.3963,4
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",main,276946112,2,2,194.1509,4
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",main,276946112,2,3,184.7961,4
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",main,276946112,2,4,188.1913,4
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",main,276946112,2,5,191.7182,4
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",main,276946112,2,6,189.9762,4
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",main,276946112,2,7,195.4724,4
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",main,536870912,2,1,263.5025,4
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",main,536870912,2,2,265.3086,4
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",main,536870912,2,3,260.8205,4
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",main,536870912,2,4,260.4752,4
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",main,536870912,2,5,261.0435,4
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",main,536870912,2,6,262.3134,4
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",main,536870912,2,7,265.6559,4
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",main,75489280,2,1,68.6678,4
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",main,75489280,2,2,69.6018,4
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",main,75489280,2,3,78.0221,4
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",main,75489280,2,4,75.0593,4
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",main,75489280,2,5,73.4422,4
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",main,75489280,2,6,68.0004,4
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",main,75489280,2,7,68.7005,4
+case1a_u_seq_128m,"Uniform, sequential",Direct-GET,134217728,1,1,24.4293,0
+case1a_u_seq_128m,"Uniform, sequential",Direct-GET,134217728,1,2,25.7597,0
+case1a_u_seq_128m,"Uniform, sequential",Direct-GET,134217728,1,3,24.4436,0
+case1a_u_seq_128m,"Uniform, sequential",Direct-GET,134217728,1,4,24.4455,0
+case1a_u_seq_128m,"Uniform, sequential",Direct-GET,134217728,1,5,24.442,0
+case1a_u_seq_128m,"Uniform, sequential",Direct-GET,134217728,1,6,65.8327,0
+case1a_u_seq_128m,"Uniform, sequential",Direct-GET,134217728,1,7,23.841,0
+case1b_u_seq_16m,"Uniform, sequential",Direct-GET,16777216,1,1,17.9592,0
+case1b_u_seq_16m,"Uniform, sequential",Direct-GET,16777216,1,2,17.6698,0
+case1b_u_seq_16m,"Uniform, sequential",Direct-GET,16777216,1,3,17.9881,0
+case1b_u_seq_16m,"Uniform, sequential",Direct-GET,16777216,1,4,18.1209,0
+case1b_u_seq_16m,"Uniform, sequential",Direct-GET,16777216,1,5,17.3667,0
+case1b_u_seq_16m,"Uniform, sequential",Direct-GET,16777216,1,6,17.103,0
+case1b_u_seq_16m,"Uniform, sequential",Direct-GET,16777216,1,7,17.4866,0
+case2a_u_shuf_128m,"Uniform, shuffled",Direct-GET,134217728,1,1,32.6441,0
+case2a_u_shuf_128m,"Uniform, shuffled",Direct-GET,134217728,1,2,32.0037,0
+case2a_u_shuf_128m,"Uniform, shuffled",Direct-GET,134217728,1,3,31.5245,0
+case2a_u_shuf_128m,"Uniform, shuffled",Direct-GET,134217728,1,4,32.6633,0
+case2a_u_shuf_128m,"Uniform, shuffled",Direct-GET,134217728,1,5,32.1608,0
+case2a_u_shuf_128m,"Uniform, shuffled",Direct-GET,134217728,1,6,31.5758,0
+case2a_u_shuf_128m,"Uniform, shuffled",Direct-GET,134217728,1,7,31.5841,0
+case2b_u_shuf_16m,"Uniform, shuffled",Direct-GET,16777216,1,1,22.5858,0
+case2b_u_shuf_16m,"Uniform, shuffled",Direct-GET,16777216,1,2,23.3776,0
+case2b_u_shuf_16m,"Uniform, shuffled",Direct-GET,16777216,1,3,23.2437,0
+case2b_u_shuf_16m,"Uniform, shuffled",Direct-GET,16777216,1,4,22.1337,0
+case2b_u_shuf_16m,"Uniform, shuffled",Direct-GET,16777216,1,5,21.7535,0
+case2b_u_shuf_16m,"Uniform, shuffled",Direct-GET,16777216,1,6,21.7297,0
+case2b_u_shuf_16m,"Uniform, shuffled",Direct-GET,16777216,1,7,22.0473,0
+case3a_r_seq_1k,"Ragged, sequential",Direct-GET,16826288,1,1,30.1644,0
+case3a_r_seq_1k,"Ragged, sequential",Direct-GET,16826288,1,2,29.3266,0
+case3a_r_seq_1k,"Ragged, sequential",Direct-GET,16826288,1,3,29.0288,0
+case3a_r_seq_1k,"Ragged, sequential",Direct-GET,16826288,1,4,28.9932,0
+case3a_r_seq_1k,"Ragged, sequential",Direct-GET,16826288,1,5,29.1319,0
+case3a_r_seq_1k,"Ragged, sequential",Direct-GET,16826288,1,6,29.0228,0
+case3a_r_seq_1k,"Ragged, sequential",Direct-GET,16826288,1,7,28.328,0
+case3b_r_seq_4k,"Ragged, sequential",Direct-GET,75489280,1,1,30.8669,0
+case3b_r_seq_4k,"Ragged, sequential",Direct-GET,75489280,1,2,30.2023,0
+case3b_r_seq_4k,"Ragged, sequential",Direct-GET,75489280,1,3,29.6776,0
+case3b_r_seq_4k,"Ragged, sequential",Direct-GET,75489280,1,4,30.2709,0
+case3b_r_seq_4k,"Ragged, sequential",Direct-GET,75489280,1,5,31.0411,0
+case3b_r_seq_4k,"Ragged, sequential",Direct-GET,75489280,1,6,32.4933,0
+case3b_r_seq_4k,"Ragged, sequential",Direct-GET,75489280,1,7,30.3262,0
+case4a_r_shuf_1k,"Ragged, shuffled",Direct-GET,16826288,1,1,30.536,0
+case4a_r_shuf_1k,"Ragged, shuffled",Direct-GET,16826288,1,2,31.2267,0
+case4a_r_shuf_1k,"Ragged, shuffled",Direct-GET,16826288,1,3,31.0376,0
+case4a_r_shuf_1k,"Ragged, shuffled",Direct-GET,16826288,1,4,31.369,0
+case4a_r_shuf_1k,"Ragged, shuffled",Direct-GET,16826288,1,5,29.5026,0
+case4a_r_shuf_1k,"Ragged, shuffled",Direct-GET,16826288,1,6,29.5521,0
+case4a_r_shuf_1k,"Ragged, shuffled",Direct-GET,16826288,1,7,30.0041,0
+case4b_r_shuf_4k,"Ragged, shuffled",Direct-GET,75489280,1,1,34.3638,0
+case4b_r_shuf_4k,"Ragged, shuffled",Direct-GET,75489280,1,2,34.6574,0
+case4b_r_shuf_4k,"Ragged, shuffled",Direct-GET,75489280,1,3,34.4357,0
+case4b_r_shuf_4k,"Ragged, shuffled",Direct-GET,75489280,1,4,35.4058,0
+case4b_r_shuf_4k,"Ragged, shuffled",Direct-GET,75489280,1,5,34.3514,0
+case4b_r_shuf_4k,"Ragged, shuffled",Direct-GET,75489280,1,6,33.1163,0
+case4b_r_shuf_4k,"Ragged, shuffled",Direct-GET,75489280,1,7,33.4244,0
+case5_scalar_1d_seq,Scalar schema fallback,Direct-GET,16384,1,1,18.5902,4
+case5_scalar_1d_seq,Scalar schema fallback,Direct-GET,16384,1,2,18.9144,4
+case5_scalar_1d_seq,Scalar schema fallback,Direct-GET,16384,1,3,17.974,4
+case5_scalar_1d_seq,Scalar schema fallback,Direct-GET,16384,1,4,17.5398,4
+case5_scalar_1d_seq,Scalar schema fallback,Direct-GET,16384,1,5,17.747,4
+case5_scalar_1d_seq,Scalar schema fallback,Direct-GET,16384,1,6,17.8926,4
+case5_scalar_1d_seq,Scalar schema fallback,Direct-GET,16384,1,7,17.6798,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",Direct-GET,2684160,1,1,10.4964,0
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",Direct-GET,2684160,1,2,9.5689,0
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",Direct-GET,2684160,1,3,9.8604,0
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",Direct-GET,2684160,1,4,9.8805,0
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",Direct-GET,2684160,1,5,9.8387,0
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",Direct-GET,2684160,1,6,9.7168,0
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",Direct-GET,2684160,1,7,9.87,0
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",Direct-GET,4229024,1,1,21.2909,0
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",Direct-GET,4229024,1,2,20.5629,0
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",Direct-GET,4229024,1,3,20.3885,0
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",Direct-GET,4229024,1,4,20.9653,0
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",Direct-GET,4229024,1,5,21.2086,0
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",Direct-GET,4229024,1,6,20.2966,0
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",Direct-GET,4229024,1,7,21.0755,0
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",Direct-GET,20528960,1,1,16.4031,0
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",Direct-GET,20528960,1,2,16.8689,0
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",Direct-GET,20528960,1,3,17.2656,0
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",Direct-GET,20528960,1,4,16.23,0
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",Direct-GET,20528960,1,5,16.1445,0
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",Direct-GET,20528960,1,6,15.9277,0
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",Direct-GET,20528960,1,7,16.6412,0
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",Direct-GET,276946112,1,1,50.5284,0
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",Direct-GET,276946112,1,2,50.7593,0
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",Direct-GET,276946112,1,3,49.7064,0
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",Direct-GET,276946112,1,4,49.6482,0
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",Direct-GET,276946112,1,5,52.0374,0
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",Direct-GET,276946112,1,6,51.9248,0
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",Direct-GET,276946112,1,7,51.3443,0
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",Direct-GET,536870912,1,1,48.018,0
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",Direct-GET,536870912,1,2,47.4663,0
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",Direct-GET,536870912,1,3,48.4288,0
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",Direct-GET,536870912,1,4,48.7953,0
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",Direct-GET,536870912,1,5,48.1648,0
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",Direct-GET,536870912,1,6,48.5967,0
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",Direct-GET,536870912,1,7,48.3486,0
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",Direct-GET,75489280,1,1,33.4258,0
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",Direct-GET,75489280,1,2,32.4559,0
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",Direct-GET,75489280,1,3,33.0246,0
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",Direct-GET,75489280,1,4,33.4245,0
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",Direct-GET,75489280,1,5,31.8456,0
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",Direct-GET,75489280,1,6,32.079,0
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",Direct-GET,75489280,1,7,34.7547,0
+case1a_u_seq_128m,"Uniform, sequential",Direct-GET,134217728,2,1,68.3876,0
+case1a_u_seq_128m,"Uniform, sequential",Direct-GET,134217728,2,2,68.9635,0
+case1a_u_seq_128m,"Uniform, sequential",Direct-GET,134217728,2,3,23.9535,0
+case1a_u_seq_128m,"Uniform, sequential",Direct-GET,134217728,2,4,24.816,0
+case1a_u_seq_128m,"Uniform, sequential",Direct-GET,134217728,2,5,24.3015,0
+case1a_u_seq_128m,"Uniform, sequential",Direct-GET,134217728,2,6,24.302,0
+case1a_u_seq_128m,"Uniform, sequential",Direct-GET,134217728,2,7,24.4126,0
+case1b_u_seq_16m,"Uniform, sequential",Direct-GET,16777216,2,1,17.0251,0
+case1b_u_seq_16m,"Uniform, sequential",Direct-GET,16777216,2,2,16.9833,0
+case1b_u_seq_16m,"Uniform, sequential",Direct-GET,16777216,2,3,17.0572,0
+case1b_u_seq_16m,"Uniform, sequential",Direct-GET,16777216,2,4,17.5154,0
+case1b_u_seq_16m,"Uniform, sequential",Direct-GET,16777216,2,5,16.6175,0
+case1b_u_seq_16m,"Uniform, sequential",Direct-GET,16777216,2,6,18.6541,0
+case1b_u_seq_16m,"Uniform, sequential",Direct-GET,16777216,2,7,16.7739,0
+case2a_u_shuf_128m,"Uniform, shuffled",Direct-GET,134217728,2,1,36.1186,0
+case2a_u_shuf_128m,"Uniform, shuffled",Direct-GET,134217728,2,2,35.6508,0
+case2a_u_shuf_128m,"Uniform, shuffled",Direct-GET,134217728,2,3,36.4801,0
+case2a_u_shuf_128m,"Uniform, shuffled",Direct-GET,134217728,2,4,35.7698,0
+case2a_u_shuf_128m,"Uniform, shuffled",Direct-GET,134217728,2,5,34.3736,0
+case2a_u_shuf_128m,"Uniform, shuffled",Direct-GET,134217728,2,6,32.6743,0
+case2a_u_shuf_128m,"Uniform, shuffled",Direct-GET,134217728,2,7,33.6577,0
+case2b_u_shuf_16m,"Uniform, shuffled",Direct-GET,16777216,2,1,26.1811,0
+case2b_u_shuf_16m,"Uniform, shuffled",Direct-GET,16777216,2,2,28.5162,0
+case2b_u_shuf_16m,"Uniform, shuffled",Direct-GET,16777216,2,3,23.0597,0
+case2b_u_shuf_16m,"Uniform, shuffled",Direct-GET,16777216,2,4,24.2106,0
+case2b_u_shuf_16m,"Uniform, shuffled",Direct-GET,16777216,2,5,25.0721,0
+case2b_u_shuf_16m,"Uniform, shuffled",Direct-GET,16777216,2,6,23.672,0
+case2b_u_shuf_16m,"Uniform, shuffled",Direct-GET,16777216,2,7,25.1253,0
+case3a_r_seq_1k,"Ragged, sequential",Direct-GET,16826288,2,1,28.849,0
+case3a_r_seq_1k,"Ragged, sequential",Direct-GET,16826288,2,2,29.8829,0
+case3a_r_seq_1k,"Ragged, sequential",Direct-GET,16826288,2,3,29.5143,0
+case3a_r_seq_1k,"Ragged, sequential",Direct-GET,16826288,2,4,29.9659,0
+case3a_r_seq_1k,"Ragged, sequential",Direct-GET,16826288,2,5,28.9129,0
+case3a_r_seq_1k,"Ragged, sequential",Direct-GET,16826288,2,6,28.7629,0
+case3a_r_seq_1k,"Ragged, sequential",Direct-GET,16826288,2,7,29.0507,0
+case3b_r_seq_4k,"Ragged, sequential",Direct-GET,75489280,2,1,33.2083,0
+case3b_r_seq_4k,"Ragged, sequential",Direct-GET,75489280,2,2,31.9984,0
+case3b_r_seq_4k,"Ragged, sequential",Direct-GET,75489280,2,3,30.6668,0
+case3b_r_seq_4k,"Ragged, sequential",Direct-GET,75489280,2,4,31.5542,0
+case3b_r_seq_4k,"Ragged, sequential",Direct-GET,75489280,2,5,31.3054,0
+case3b_r_seq_4k,"Ragged, sequential",Direct-GET,75489280,2,6,30.6791,0
+case3b_r_seq_4k,"Ragged, sequential",Direct-GET,75489280,2,7,33.7849,0
+case4a_r_shuf_1k,"Ragged, shuffled",Direct-GET,16826288,2,1,31.0597,0
+case4a_r_shuf_1k,"Ragged, shuffled",Direct-GET,16826288,2,2,31.3935,0
+case4a_r_shuf_1k,"Ragged, shuffled",Direct-GET,16826288,2,3,31.421,0
+case4a_r_shuf_1k,"Ragged, shuffled",Direct-GET,16826288,2,4,31.5071,0
+case4a_r_shuf_1k,"Ragged, shuffled",Direct-GET,16826288,2,5,31.3001,0
+case4a_r_shuf_1k,"Ragged, shuffled",Direct-GET,16826288,2,6,31.779,0
+case4a_r_shuf_1k,"Ragged, shuffled",Direct-GET,16826288,2,7,31.6427,0
+case4b_r_shuf_4k,"Ragged, shuffled",Direct-GET,75489280,2,1,32.232,0
+case4b_r_shuf_4k,"Ragged, shuffled",Direct-GET,75489280,2,2,33.1822,0
+case4b_r_shuf_4k,"Ragged, shuffled",Direct-GET,75489280,2,3,33.0232,0
+case4b_r_shuf_4k,"Ragged, shuffled",Direct-GET,75489280,2,4,34.4226,0
+case4b_r_shuf_4k,"Ragged, shuffled",Direct-GET,75489280,2,5,34.2898,0
+case4b_r_shuf_4k,"Ragged, shuffled",Direct-GET,75489280,2,6,35.2416,0
+case4b_r_shuf_4k,"Ragged, shuffled",Direct-GET,75489280,2,7,34.024,0
+case5_scalar_1d_seq,Scalar schema fallback,Direct-GET,16384,2,1,18.7335,4
+case5_scalar_1d_seq,Scalar schema fallback,Direct-GET,16384,2,2,18.5813,4
+case5_scalar_1d_seq,Scalar schema fallback,Direct-GET,16384,2,3,17.916,4
+case5_scalar_1d_seq,Scalar schema fallback,Direct-GET,16384,2,4,18.3071,4
+case5_scalar_1d_seq,Scalar schema fallback,Direct-GET,16384,2,5,18.244,4
+case5_scalar_1d_seq,Scalar schema fallback,Direct-GET,16384,2,6,18.2938,4
+case5_scalar_1d_seq,Scalar schema fallback,Direct-GET,16384,2,7,17.7434,4
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",Direct-GET,2684160,2,1,10.2182,0
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",Direct-GET,2684160,2,2,9.7377,0
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",Direct-GET,2684160,2,3,10.6802,0
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",Direct-GET,2684160,2,4,10.6505,0
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",Direct-GET,2684160,2,5,10.2544,0
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",Direct-GET,2684160,2,6,10.4699,0
+case7a_verl_r_shuf_small,"Ragged, shuffled, 32 rows",Direct-GET,2684160,2,7,10.6263,0
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",Direct-GET,4229024,2,1,20.3392,0
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",Direct-GET,4229024,2,2,20.2,0
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",Direct-GET,4229024,2,3,20.3235,0
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",Direct-GET,4229024,2,4,21.0275,0
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",Direct-GET,4229024,2,5,20.5908,0
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",Direct-GET,4229024,2,6,22.8082,0
+case7b_verl_r_shuf_tiny,"Ragged, shuffled, 512 rows",Direct-GET,4229024,2,7,22.5723,0
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",Direct-GET,20528960,2,1,16.5393,0
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",Direct-GET,20528960,2,2,16.4154,0
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",Direct-GET,20528960,2,3,16.6855,0
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",Direct-GET,20528960,2,4,16.64,0
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",Direct-GET,20528960,2,5,15.9031,0
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",Direct-GET,20528960,2,6,16.4001,0
+case7c_verl_r_shuf_medium,"Ragged, shuffled, 256 rows",Direct-GET,20528960,2,7,16.3384,0
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",Direct-GET,276946112,2,1,50.026,0
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",Direct-GET,276946112,2,2,50.477,0
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",Direct-GET,276946112,2,3,50.648,0
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",Direct-GET,276946112,2,4,51.9032,0
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",Direct-GET,276946112,2,5,51.6903,0
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",Direct-GET,276946112,2,6,51.3231,0
+case7d_verl_r_shuf_large,"Ragged, shuffled, 1,024 rows",Direct-GET,276946112,2,7,51.6735,0
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",Direct-GET,536870912,2,1,46.9206,0
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",Direct-GET,536870912,2,2,45.9352,0
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",Direct-GET,536870912,2,3,45.9161,0
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",Direct-GET,536870912,2,4,46.8192,0
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",Direct-GET,536870912,2,5,46.6251,0
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",Direct-GET,536870912,2,6,46.4227,0
+case8_kv_link_shuf_groups,"Shuffled kv_link, groups of 8",Direct-GET,536870912,2,7,46.0338,0
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",Direct-GET,75489280,2,1,31.2282,0
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",Direct-GET,75489280,2,2,31.6402,0
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",Direct-GET,75489280,2,3,31.257,0
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",Direct-GET,75489280,2,4,31.8666,0
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",Direct-GET,75489280,2,5,30.9754,0
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",Direct-GET,75489280,2,6,32.5075,0
+case6_1su_r_seq_4k,"Ragged, sequential, 1 remote SU",Direct-GET,75489280,2,7,32.3081,0
