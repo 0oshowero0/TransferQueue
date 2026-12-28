@@ -1,0 +1,609 @@
+placement,block,call,version,writer_ms,writer_full_gc,writer_full_gc_ms
+4 cores contended,10-classic,1,main,43.42995211,0,0.00000000
+4 cores contended,10-classic,2,main,43.19629818,0,0.00000000
+4 cores contended,10-classic,3,main,42.30207205,0,0.00000000
+4 cores contended,10-classic,4,main,42.28720441,0,0.00000000
+4 cores contended,10-classic,5,main,235.70372537,0,0.00000000
+4 cores contended,10-classic,6,main,79.71164584,0,0.00000000
+4 cores contended,10-classic,7,main,42.64575616,0,0.00000000
+4 cores contended,10-classic,8,main,49.66390878,0,0.00000000
+4 cores contended,10-classic,9,main,42.93984920,0,0.00000000
+4 cores contended,10-classic,10,main,84.59806442,0,0.00000000
+4 cores contended,10-classic,11,main,47.13650420,0,0.00000000
+4 cores contended,10-classic,12,main,252.53689289,0,0.00000000
+4 cores contended,10-classic,13,main,44.83707622,0,0.00000000
+4 cores contended,10-classic,14,main,67.02944264,0,0.00000000
+4 cores contended,10-classic,15,main,257.33368099,0,0.00000000
+4 cores contended,10-classic,16,main,84.12265405,0,0.00000000
+4 cores contended,10-classic,17,main,49.33267459,0,0.00000000
+4 cores contended,10-classic,18,main,221.96292505,0,0.00000000
+4 cores contended,10-classic,19,main,43.57485101,0,0.00000000
+4 cores contended,10-classic,20,main,67.33619794,0,0.00000000
+4 cores contended,10-classic,21,main,274.93942529,0,0.00000000
+4 cores contended,10-classic,22,main,273.24433625,0,0.00000000
+4 cores contended,10-classic,23,main,164.52411935,0,0.00000000
+4 cores contended,10-classic,24,main,77.96023041,0,0.00000000
+4 cores contended,10-classic,25,main,89.40304816,0,0.00000000
+4 cores contended,10-classic,26,main,276.57089010,0,0.00000000
+4 cores contended,10-classic,27,main,209.84519273,0,0.00000000
+4 cores contended,10-classic,28,main,79.03908566,0,0.00000000
+4 cores contended,10-classic,29,main,79.05099168,0,0.00000000
+4 cores contended,10-classic,30,main,44.82865706,0,0.00000000
+4 cores contended,10-classic,31,main,43.48789155,0,0.00000000
+4 cores contended,10-classic,32,main,43.28446463,0,0.00000000
+4 cores contended,10-classic,33,main,99.67930242,0,0.00000000
+4 cores contended,10-classic,34,main,79.11679521,0,0.00000000
+4 cores contended,10-classic,35,main,44.88923028,0,0.00000000
+4 cores contended,10-classic,36,main,275.20474046,0,0.00000000
+4 cores contended,10-classic,37,main,271.88714966,0,0.00000000
+4 cores contended,10-classic,38,main,274.31413531,0,0.00000000
+4 cores contended,10-classic,39,main,273.59487489,0,0.00000000
+4 cores contended,10-classic,40,main,143.37519556,0,0.00000000
+4 cores contended,10-classic,41,main,257.11067021,0,0.00000000
+4 cores contended,10-classic,42,main,274.68817309,0,0.00000000
+4 cores contended,10-classic,43,main,174.79376867,0,0.00000000
+4 cores contended,10-classic,44,main,42.30611026,0,0.00000000
+4 cores contended,10-classic,45,main,44.95490715,0,0.00000000
+4 cores contended,10-classic,46,main,274.51616526,0,0.00000000
+4 cores contended,10-classic,47,main,132.96183571,0,0.00000000
+4 cores contended,10-classic,48,main,43.58460009,0,0.00000000
+5 cores clear,10-solo,1,main,42.33388230,0,0.00000000
+5 cores clear,10-solo,2,main,43.47123951,0,0.00000000
+5 cores clear,10-solo,3,main,42.91957244,0,0.00000000
+5 cores clear,10-solo,4,main,42.63792932,0,0.00000000
+5 cores clear,10-solo,5,main,43.47753525,0,0.00000000
+5 cores clear,10-solo,6,main,44.18017343,0,0.00000000
+5 cores clear,10-solo,7,main,44.71792281,0,0.00000000
+5 cores clear,10-solo,8,main,51.57091469,0,0.00000000
+5 cores clear,10-solo,9,main,44.79240626,0,0.00000000
+5 cores clear,10-solo,10,main,43.81555691,0,0.00000000
+5 cores clear,10-solo,11,main,43.55100915,0,0.00000000
+5 cores clear,10-solo,12,main,43.65752637,0,0.00000000
+5 cores clear,10-solo,13,main,45.32739148,0,0.00000000
+5 cores clear,10-solo,14,main,43.69215295,0,0.00000000
+5 cores clear,10-solo,15,main,44.72838342,0,0.00000000
+5 cores clear,10-solo,16,main,43.35978627,0,0.00000000
+5 cores clear,10-solo,17,main,47.88084701,0,0.00000000
+5 cores clear,10-solo,18,main,47.58771509,0,0.00000000
+5 cores clear,10-solo,19,main,44.16459426,0,0.00000000
+5 cores clear,10-solo,20,main,45.19280419,0,0.00000000
+5 cores clear,10-solo,21,main,46.17914557,0,0.00000000
+5 cores clear,10-solo,22,main,46.18889466,0,0.00000000
+5 cores clear,10-solo,23,main,48.28570411,0,0.00000000
+5 cores clear,10-solo,24,main,47.80581594,0,0.00000000
+5 cores clear,10-solo,25,main,47.12037370,0,0.00000000
+5 cores clear,10-solo,26,main,44.92396861,0,0.00000000
+5 cores clear,10-solo,27,main,47.63294384,0,0.00000000
+5 cores clear,10-solo,28,main,45.88356614,0,0.00000000
+5 cores clear,10-solo,29,main,49.01733249,0,0.00000000
+5 cores clear,10-solo,30,main,46.15426064,0,0.00000000
+5 cores clear,10-solo,31,main,45.49262300,0,0.00000000
+5 cores clear,10-solo,32,main,44.77059841,0,0.00000000
+5 cores clear,10-solo,33,main,45.44612393,0,0.00000000
+5 cores clear,10-solo,34,main,44.90998015,0,0.00000000
+5 cores clear,10-solo,35,main,43.99307445,0,0.00000000
+5 cores clear,10-solo,36,main,46.64017260,0,0.00000000
+5 cores clear,10-solo,37,main,46.05757818,0,0.00000000
+5 cores clear,10-solo,38,main,45.24642602,0,0.00000000
+5 cores clear,10-solo,39,main,42.24362969,0,0.00000000
+5 cores clear,10-solo,40,main,45.24288327,0,0.00000000
+5 cores clear,10-solo,41,main,46.04770243,0,0.00000000
+5 cores clear,10-solo,42,main,42.96024144,0,0.00000000
+5 cores clear,10-solo,43,main,43.06194931,0,0.00000000
+5 cores clear,10-solo,44,main,42.54235327,0,0.00000000
+5 cores clear,10-solo,45,main,44.33662817,0,0.00000000
+5 cores clear,10-solo,46,main,42.33354703,0,0.00000000
+5 cores clear,10-solo,47,main,42.82458499,0,0.00000000
+5 cores clear,10-solo,48,main,42.90558770,0,0.00000000
+5 cores clear,10-solo,49,main,181.42566457,1,139.24947008
+5 cores clear,10-solo,50,main,43.75177994,0,0.00000000
+5 cores clear,10-solo,51,main,43.78845543,0,0.00000000
+5 cores clear,10-solo,52,main,43.26319695,0,0.00000000
+5 cores clear,10-solo2,1,main,43.71762648,0,0.00000000
+5 cores clear,10-solo2,2,main,43.34805161,0,0.00000000
+5 cores clear,10-solo2,3,main,43.13607141,0,0.00000000
+5 cores clear,10-solo2,4,main,43.30863431,0,0.00000000
+5 cores clear,10-solo2,5,main,43.89738292,0,0.00000000
+5 cores clear,10-solo2,6,main,44.76022348,0,0.00000000
+5 cores clear,10-solo2,7,main,43.19772124,0,0.00000000
+5 cores clear,10-solo2,8,main,47.43215442,0,0.00000000
+5 cores clear,10-solo2,9,main,54.15482819,0,0.00000000
+5 cores clear,10-solo2,10,main,43.62164810,0,0.00000000
+5 cores clear,10-solo2,11,main,42.39283502,0,0.00000000
+5 cores clear,10-solo2,12,main,43.17285120,0,0.00000000
+5 cores clear,10-solo2,13,main,42.61076823,0,0.00000000
+5 cores clear,10-solo2,14,main,42.44323820,0,0.00000000
+5 cores clear,10-solo2,15,main,43.09083149,0,0.00000000
+5 cores clear,10-solo2,16,main,45.74977607,0,0.00000000
+5 cores clear,10-solo2,17,main,47.09532484,0,0.00000000
+5 cores clear,10-solo2,18,main,43.90363023,0,0.00000000
+5 cores clear,10-solo2,19,main,43.75602305,0,0.00000000
+5 cores clear,10-solo2,20,main,43.64017397,0,0.00000000
+5 cores clear,10-solo2,21,main,43.88770461,0,0.00000000
+5 cores clear,10-solo2,22,main,43.84712130,0,0.00000000
+5 cores clear,10-solo2,23,main,44.51878741,0,0.00000000
+5 cores clear,10-solo2,24,main,44.52855512,0,0.00000000
+5 cores clear,10-solo2,25,main,44.27726567,0,0.00000000
+5 cores clear,10-solo2,26,main,44.29166019,0,0.00000000
+5 cores clear,10-solo2,27,main,43.40008646,0,0.00000000
+5 cores clear,10-solo2,28,main,44.27118972,0,0.00000000
+5 cores clear,10-solo2,29,main,42.62598976,0,0.00000000
+5 cores clear,10-solo2,30,main,46.79838941,0,0.00000000
+5 cores clear,10-solo2,31,main,42.61765257,0,0.00000000
+5 cores clear,10-solo2,32,main,43.21075603,0,0.00000000
+5 cores clear,10-solo2,33,main,43.35188866,0,0.00000000
+5 cores clear,10-solo2,34,main,42.77727008,0,0.00000000
+5 cores clear,10-solo2,35,main,44.05439645,0,0.00000000
+5 cores clear,10-solo2,36,main,43.29173639,0,0.00000000
+5 cores clear,10-solo2,37,main,44.51730475,0,0.00000000
+5 cores clear,10-solo2,38,main,42.60607064,0,0.00000000
+5 cores clear,10-solo2,39,main,42.42980853,0,0.00000000
+5 cores clear,10-solo2,40,main,42.15206951,0,0.00000000
+5 cores clear,10-solo2,41,main,42.80035570,0,0.00000000
+5 cores clear,10-solo2,42,main,43.20185259,0,0.00000000
+5 cores clear,10-solo2,43,main,43.50917041,0,0.00000000
+5 cores clear,10-solo2,44,main,42.99007356,0,0.00000000
+5 cores clear,10-solo2,45,main,42.97332466,0,0.00000000
+5 cores clear,10-solo2,46,main,44.35163736,0,0.00000000
+5 cores clear,10-solo2,47,main,45.07492855,0,0.00000000
+5 cores clear,10-solo2,48,main,43.01944375,0,0.00000000
+5 cores clear,10-solo2,49,main,42.99400002,0,0.00000000
+5 cores clear,10-solo2,50,main,43.58428717,0,0.00000000
+5 cores clear,10-solo2,51,main,42.69496351,0,0.00000000
+5 cores clear,10-solo2,52,main,43.35296154,0,0.00000000
+4 cores contended,7-classic,1,main,154.89242226,0,0.00000000
+4 cores contended,7-classic,2,main,43.54754835,0,0.00000000
+4 cores contended,7-classic,3,main,44.00978610,0,0.00000000
+4 cores contended,7-classic,4,main,45.72093859,0,0.00000000
+4 cores contended,7-classic,5,main,46.11904919,0,0.00000000
+4 cores contended,7-classic,6,main,43.07156801,0,0.00000000
+4 cores contended,7-classic,7,main,236.96257547,0,0.00000000
+4 cores contended,7-classic,8,main,42.99452156,0,0.00000000
+4 cores contended,7-classic,9,main,225.56452826,0,0.00000000
+4 cores contended,7-classic,10,main,43.29942539,0,0.00000000
+4 cores contended,7-classic,11,main,344.26911920,0,0.00000000
+4 cores contended,7-classic,12,main,43.18247363,0,0.00000000
+4 cores contended,7-classic,13,main,43.40299219,0,0.00000000
+4 cores contended,7-classic,14,main,69.68839839,0,0.00000000
+4 cores contended,7-classic,15,main,165.50574079,1,119.03141811
+4 cores contended,7-classic,16,main,311.91563979,0,0.00000000
+4 cores contended,7-classic,17,main,45.49814388,0,0.00000000
+4 cores contended,7-classic,18,main,45.77766731,0,0.00000000
+4 cores contended,7-classic,19,main,129.07011807,0,0.00000000
+4 cores contended,7-classic,20,main,342.06343070,0,0.00000000
+4 cores contended,7-classic,21,main,44.82429475,0,0.00000000
+4 cores contended,7-classic,22,main,44.50163618,0,0.00000000
+4 cores contended,7-classic,23,main,93.49893034,0,0.00000000
+4 cores contended,7-classic,24,main,46.26362771,0,0.00000000
+4 cores contended,7-classic,25,main,149.50904250,0,0.00000000
+4 cores contended,7-classic,26,main,341.62054211,0,0.00000000
+4 cores contended,7-classic,27,main,142.78853312,0,0.00000000
+4 cores contended,7-classic,28,main,274.99136329,0,0.00000000
+4 cores contended,7-classic,29,main,341.22888371,0,0.00000000
+4 cores contended,7-classic,30,main,341.31137654,0,0.00000000
+4 cores contended,7-classic,31,main,219.20875460,0,0.00000000
+4 cores contended,7-classic,32,main,68.55348870,0,0.00000000
+4 cores contended,7-classic,33,main,100.52052885,0,0.00000000
+4 cores contended,7-classic,34,main,120.15522271,0,0.00000000
+4 cores contended,7-classic,35,main,41.92233831,0,0.00000000
+4 cores contended,7-classic,36,main,43.94425452,0,0.00000000
+4 cores contended,7-classic,37,main,42.19457507,0,0.00000000
+4 cores contended,7-classic,38,main,43.11986268,0,0.00000000
+4 cores contended,7-classic,39,main,90.13890103,0,0.00000000
+4 cores contended,7-classic,40,main,49.76849630,0,0.00000000
+4 cores contended,7-classic,41,main,207.28453249,0,0.00000000
+4 cores contended,7-classic,42,main,84.96798575,0,0.00000000
+4 cores contended,7-classic,43,main,42.81268269,0,0.00000000
+4 cores contended,7-classic,44,main,43.27144846,0,0.00000000
+4 cores contended,7-classic,45,main,57.34674260,0,0.00000000
+4 cores contended,7-classic,46,main,76.23178884,0,0.00000000
+4 cores contended,7-classic,47,main,46.26712576,0,0.00000000
+4 cores contended,7-classic,48,main,145.15283704,0,0.00000000
+5 cores clear,7-solo,1,main,42.43526980,0,0.00000000
+5 cores clear,7-solo,2,main,43.81471872,0,0.00000000
+5 cores clear,7-solo,3,main,43.68972778,0,0.00000000
+5 cores clear,7-solo,4,main,43.74565929,0,0.00000000
+5 cores clear,7-solo,5,main,44.07003522,0,0.00000000
+5 cores clear,7-solo,6,main,42.76132956,0,0.00000000
+5 cores clear,7-solo,7,main,44.11211237,0,0.00000000
+5 cores clear,7-solo,8,main,42.85808653,0,0.00000000
+5 cores clear,7-solo,9,main,43.04062948,0,0.00000000
+5 cores clear,7-solo,10,main,43.37873682,0,0.00000000
+5 cores clear,7-solo,11,main,43.73992980,0,0.00000000
+5 cores clear,7-solo,12,main,43.54327545,0,0.00000000
+5 cores clear,7-solo,13,main,43.91840100,0,0.00000000
+5 cores clear,7-solo,14,main,66.64552912,0,0.00000000
+5 cores clear,7-solo,15,main,42.56954417,0,0.00000000
+5 cores clear,7-solo,16,main,43.09705272,0,0.00000000
+5 cores clear,7-solo,17,main,42.16681048,0,0.00000000
+5 cores clear,7-solo,18,main,43.54064539,0,0.00000000
+5 cores clear,7-solo,19,main,43.64203289,0,0.00000000
+5 cores clear,7-solo,20,main,41.99816287,0,0.00000000
+5 cores clear,7-solo,21,main,44.74951699,0,0.00000000
+5 cores clear,7-solo,22,main,43.66854951,0,0.00000000
+5 cores clear,7-solo,23,main,43.05284470,0,0.00000000
+5 cores clear,7-solo,24,main,43.11666265,0,0.00000000
+5 cores clear,7-solo,25,main,42.59797931,0,0.00000000
+5 cores clear,7-solo,26,main,43.30435768,0,0.00000000
+5 cores clear,7-solo,27,main,42.54492000,0,0.00000000
+5 cores clear,7-solo,28,main,41.64872691,0,0.00000000
+5 cores clear,7-solo,29,main,42.07022488,0,0.00000000
+5 cores clear,7-solo,30,main,41.89212248,0,0.00000000
+5 cores clear,7-solo,31,main,47.50774801,0,0.00000000
+5 cores clear,7-solo,32,main,41.89040139,0,0.00000000
+5 cores clear,7-solo,33,main,42.52166674,0,0.00000000
+5 cores clear,7-solo,34,main,42.23366454,0,0.00000000
+5 cores clear,7-solo,35,main,42.54087061,0,0.00000000
+5 cores clear,7-solo,36,main,42.54863784,0,0.00000000
+5 cores clear,7-solo,37,main,42.37754643,0,0.00000000
+5 cores clear,7-solo,38,main,42.27803275,0,0.00000000
+5 cores clear,7-solo,39,main,42.36244038,0,0.00000000
+5 cores clear,7-solo,40,main,41.66246951,0,0.00000000
+5 cores clear,7-solo,41,main,44.69087347,0,0.00000000
+5 cores clear,7-solo,42,main,44.02341694,0,0.00000000
+5 cores clear,7-solo,43,main,54.78787422,0,0.00000000
+5 cores clear,7-solo,44,main,42.62415692,0,0.00000000
+5 cores clear,7-solo,45,main,42.75264218,0,0.00000000
+5 cores clear,7-solo,46,main,42.14828834,0,0.00000000
+5 cores clear,7-solo,47,main,54.80922014,0,0.00000000
+5 cores clear,7-solo,48,main,43.48975793,0,0.00000000
+5 cores clear,7-solo,49,main,41.60648584,0,0.00000000
+5 cores clear,7-solo,50,main,43.21669415,0,0.00000000
+5 cores clear,7-solo,51,main,45.85963860,0,0.00000000
+5 cores clear,7-solo,52,main,42.49797016,0,0.00000000
+5 cores clear,7-solo2,1,main,44.54381391,0,0.00000000
+5 cores clear,7-solo2,2,main,42.69905761,0,0.00000000
+5 cores clear,7-solo2,3,main,44.05821487,0,0.00000000
+5 cores clear,7-solo2,4,main,42.54661873,0,0.00000000
+5 cores clear,7-solo2,5,main,42.95321181,0,0.00000000
+5 cores clear,7-solo2,6,main,43.37522760,0,0.00000000
+5 cores clear,7-solo2,7,main,42.85967350,0,0.00000000
+5 cores clear,7-solo2,8,main,44.36587542,0,0.00000000
+5 cores clear,7-solo2,9,main,42.51313955,0,0.00000000
+5 cores clear,7-solo2,10,main,42.56476834,0,0.00000000
+5 cores clear,7-solo2,11,main,41.98369756,0,0.00000000
+5 cores clear,7-solo2,12,main,44.32402924,0,0.00000000
+5 cores clear,7-solo2,13,main,42.66216606,0,0.00000000
+5 cores clear,7-solo2,14,main,154.63452786,1,108.33606124
+5 cores clear,7-solo2,15,main,47.38055915,0,0.00000000
+5 cores clear,7-solo2,16,main,45.07032409,0,0.00000000
+5 cores clear,7-solo2,17,main,42.32409224,0,0.00000000
+5 cores clear,7-solo2,18,main,44.45754364,0,0.00000000
+5 cores clear,7-solo2,19,main,43.65180805,0,0.00000000
+5 cores clear,7-solo2,20,main,43.32385957,0,0.00000000
+5 cores clear,7-solo2,21,main,46.47725448,0,0.00000000
+5 cores clear,7-solo2,22,main,44.94410381,0,0.00000000
+5 cores clear,7-solo2,23,main,42.91174933,0,0.00000000
+5 cores clear,7-solo2,24,main,43.06571931,0,0.00000000
+5 cores clear,7-solo2,25,main,42.56118461,0,0.00000000
+5 cores clear,7-solo2,26,main,43.40432212,0,0.00000000
+5 cores clear,7-solo2,27,main,41.83148965,0,0.00000000
+5 cores clear,7-solo2,28,main,42.15362296,0,0.00000000
+5 cores clear,7-solo2,29,main,42.94705018,0,0.00000000
+5 cores clear,7-solo2,30,main,42.72557423,0,0.00000000
+5 cores clear,7-solo2,31,main,41.63856059,0,0.00000000
+5 cores clear,7-solo2,32,main,42.86650196,0,0.00000000
+5 cores clear,7-solo2,33,main,42.76403412,0,0.00000000
+5 cores clear,7-solo2,34,main,42.53051803,0,0.00000000
+5 cores clear,7-solo2,35,main,42.82857850,0,0.00000000
+5 cores clear,7-solo2,36,main,43.09992492,0,0.00000000
+5 cores clear,7-solo2,37,main,42.08925739,0,0.00000000
+5 cores clear,7-solo2,38,main,40.95907137,0,0.00000000
+5 cores clear,7-solo2,39,main,43.02950576,0,0.00000000
+5 cores clear,7-solo2,40,main,42.22856462,0,0.00000000
+5 cores clear,7-solo2,41,main,43.01145300,0,0.00000000
+5 cores clear,7-solo2,42,main,45.63762620,0,0.00000000
+5 cores clear,7-solo2,43,main,42.29843616,0,0.00000000
+5 cores clear,7-solo2,44,main,56.50016293,0,0.00000000
+5 cores clear,7-solo2,45,main,41.52999446,0,0.00000000
+5 cores clear,7-solo2,46,main,42.92163253,0,0.00000000
+5 cores clear,7-solo2,47,main,44.39387843,0,0.00000000
+5 cores clear,7-solo2,48,main,43.11592132,0,0.00000000
+5 cores clear,7-solo2,49,main,44.40741614,0,0.00000000
+5 cores clear,7-solo2,50,main,43.15520823,0,0.00000000
+5 cores clear,7-solo2,51,main,42.16110334,0,0.00000000
+5 cores clear,7-solo2,52,main,43.54343936,0,0.00000000
+4 cores contended,8-classic,1,This PR,248.73973802,0,0.00000000
+4 cores contended,8-classic,2,This PR,113.26997727,0,0.00000000
+4 cores contended,8-classic,3,This PR,258.67473334,0,0.00000000
+4 cores contended,8-classic,4,This PR,92.60828793,0,0.00000000
+4 cores contended,8-classic,5,This PR,44.73518953,0,0.00000000
+4 cores contended,8-classic,6,This PR,41.35315120,0,0.00000000
+4 cores contended,8-classic,7,This PR,41.05516896,0,0.00000000
+4 cores contended,8-classic,8,This PR,108.47450048,0,0.00000000
+4 cores contended,8-classic,9,This PR,258.36174563,0,0.00000000
+4 cores contended,8-classic,10,This PR,213.11366931,0,0.00000000
+4 cores contended,8-classic,11,This PR,44.94483769,0,0.00000000
+4 cores contended,8-classic,12,This PR,42.31774434,0,0.00000000
+4 cores contended,8-classic,13,This PR,151.59582347,0,0.00000000
+4 cores contended,8-classic,14,This PR,42.15441644,0,0.00000000
+4 cores contended,8-classic,15,This PR,50.68868399,0,0.00000000
+4 cores contended,8-classic,16,This PR,261.24827191,0,0.00000000
+4 cores contended,8-classic,17,This PR,260.17763093,0,0.00000000
+4 cores contended,8-classic,18,This PR,257.28993490,0,0.00000000
+4 cores contended,8-classic,19,This PR,202.07648352,0,0.00000000
+4 cores contended,8-classic,20,This PR,42.91235283,0,0.00000000
+4 cores contended,8-classic,21,This PR,42.09253192,0,0.00000000
+4 cores contended,8-classic,22,This PR,84.92958173,0,0.00000000
+4 cores contended,8-classic,23,This PR,95.29035166,0,0.00000000
+4 cores contended,8-classic,24,This PR,254.23889607,0,0.00000000
+4 cores contended,8-classic,25,This PR,235.10161787,0,0.00000000
+4 cores contended,8-classic,26,This PR,42.24477336,0,0.00000000
+4 cores contended,8-classic,27,This PR,258.26745108,0,0.00000000
+4 cores contended,8-classic,28,This PR,44.68492791,0,0.00000000
+4 cores contended,8-classic,29,This PR,209.93839949,0,0.00000000
+4 cores contended,8-classic,30,This PR,260.46314090,0,0.00000000
+4 cores contended,8-classic,31,This PR,51.38400942,0,0.00000000
+4 cores contended,8-classic,32,This PR,41.96145386,0,0.00000000
+4 cores contended,8-classic,33,This PR,234.96150970,0,0.00000000
+4 cores contended,8-classic,34,This PR,208.24340358,0,0.00000000
+4 cores contended,8-classic,35,This PR,126.16648898,0,0.00000000
+4 cores contended,8-classic,36,This PR,256.88625872,0,0.00000000
+4 cores contended,8-classic,37,This PR,201.62561163,0,0.00000000
+4 cores contended,8-classic,38,This PR,48.83726314,0,0.00000000
+4 cores contended,8-classic,39,This PR,211.21830493,0,0.00000000
+4 cores contended,8-classic,40,This PR,44.31465268,0,0.00000000
+4 cores contended,8-classic,41,This PR,41.15991667,0,0.00000000
+4 cores contended,8-classic,42,This PR,42.05584899,0,0.00000000
+4 cores contended,8-classic,43,This PR,41.31924361,0,0.00000000
+4 cores contended,8-classic,44,This PR,226.90463066,0,0.00000000
+4 cores contended,8-classic,45,This PR,117.61654913,0,0.00000000
+4 cores contended,8-classic,46,This PR,197.10405171,0,0.00000000
+4 cores contended,8-classic,47,This PR,42.48357564,0,0.00000000
+4 cores contended,8-classic,48,This PR,260.75447351,0,0.00000000
+5 cores clear,8-solo,1,This PR,40.87599367,0,0.00000000
+5 cores clear,8-solo,2,This PR,41.36612266,0,0.00000000
+5 cores clear,8-solo,3,This PR,41.00396857,0,0.00000000
+5 cores clear,8-solo,4,This PR,41.25597328,0,0.00000000
+5 cores clear,8-solo,5,This PR,40.55272415,0,0.00000000
+5 cores clear,8-solo,6,This PR,41.51540995,0,0.00000000
+5 cores clear,8-solo,7,This PR,41.06611386,0,0.00000000
+5 cores clear,8-solo,8,This PR,41.15111008,0,0.00000000
+5 cores clear,8-solo,9,This PR,41.16640612,0,0.00000000
+5 cores clear,8-solo,10,This PR,41.47394747,0,0.00000000
+5 cores clear,8-solo,11,This PR,41.61597043,0,0.00000000
+5 cores clear,8-solo,12,This PR,41.12649336,0,0.00000000
+5 cores clear,8-solo,13,This PR,41.06760025,0,0.00000000
+5 cores clear,8-solo,14,This PR,41.57708585,0,0.00000000
+5 cores clear,8-solo,15,This PR,41.33398831,0,0.00000000
+5 cores clear,8-solo,16,This PR,42.16563329,0,0.00000000
+5 cores clear,8-solo,17,This PR,42.56923497,0,0.00000000
+5 cores clear,8-solo,18,This PR,41.32325202,0,0.00000000
+5 cores clear,8-solo,19,This PR,41.42868146,0,0.00000000
+5 cores clear,8-solo,20,This PR,45.76035216,0,0.00000000
+5 cores clear,8-solo,21,This PR,44.98251900,0,0.00000000
+5 cores clear,8-solo,22,This PR,45.00348866,0,0.00000000
+5 cores clear,8-solo,23,This PR,40.76196626,0,0.00000000
+5 cores clear,8-solo,24,This PR,41.67514294,0,0.00000000
+5 cores clear,8-solo,25,This PR,43.83433610,0,0.00000000
+5 cores clear,8-solo,26,This PR,41.03216901,0,0.00000000
+5 cores clear,8-solo,27,This PR,41.11225531,0,0.00000000
+5 cores clear,8-solo,28,This PR,41.12575948,0,0.00000000
+5 cores clear,8-solo,29,This PR,43.41871291,0,0.00000000
+5 cores clear,8-solo,30,This PR,41.72746837,0,0.00000000
+5 cores clear,8-solo,31,This PR,41.60661623,0,0.00000000
+5 cores clear,8-solo,32,This PR,42.61881486,0,0.00000000
+5 cores clear,8-solo,33,This PR,41.13344103,0,0.00000000
+5 cores clear,8-solo,34,This PR,43.02217811,0,0.00000000
+5 cores clear,8-solo,35,This PR,45.23564130,0,0.00000000
+5 cores clear,8-solo,36,This PR,41.83066636,0,0.00000000
+5 cores clear,8-solo,37,This PR,44.41911727,0,0.00000000
+5 cores clear,8-solo,38,This PR,41.97242111,0,0.00000000
+5 cores clear,8-solo,39,This PR,42.79830307,0,0.00000000
+5 cores clear,8-solo,40,This PR,41.02250934,0,0.00000000
+5 cores clear,8-solo,41,This PR,41.34261236,0,0.00000000
+5 cores clear,8-solo,42,This PR,41.20860621,0,0.00000000
+5 cores clear,8-solo,43,This PR,41.86291620,0,0.00000000
+5 cores clear,8-solo,44,This PR,40.70029408,0,0.00000000
+5 cores clear,8-solo,45,This PR,74.33558628,0,0.00000000
+5 cores clear,8-solo,46,This PR,42.28803143,0,0.00000000
+5 cores clear,8-solo,47,This PR,41.69022664,0,0.00000000
+5 cores clear,8-solo,48,This PR,42.65874624,0,0.00000000
+5 cores clear,8-solo,49,This PR,41.72509164,0,0.00000000
+5 cores clear,8-solo,50,This PR,42.70231351,0,0.00000000
+5 cores clear,8-solo,51,This PR,42.20082238,0,0.00000000
+5 cores clear,8-solo,52,This PR,42.25404561,0,0.00000000
+5 cores clear,8-solo2,1,This PR,42.15228558,0,0.00000000
+5 cores clear,8-solo2,2,This PR,42.24792495,0,0.00000000
+5 cores clear,8-solo2,3,This PR,43.59038174,0,0.00000000
+5 cores clear,8-solo2,4,This PR,45.15758529,0,0.00000000
+5 cores clear,8-solo2,5,This PR,42.57915169,0,0.00000000
+5 cores clear,8-solo2,6,This PR,42.41578653,0,0.00000000
+5 cores clear,8-solo2,7,This PR,43.28536987,0,0.00000000
+5 cores clear,8-solo2,8,This PR,42.07132012,0,0.00000000
+5 cores clear,8-solo2,9,This PR,42.54166037,0,0.00000000
+5 cores clear,8-solo2,10,This PR,43.39078814,0,0.00000000
+5 cores clear,8-solo2,11,This PR,41.92944244,0,0.00000000
+5 cores clear,8-solo2,12,This PR,42.54514724,0,0.00000000
+5 cores clear,8-solo2,13,This PR,45.83072290,0,0.00000000
+5 cores clear,8-solo2,14,This PR,42.45533794,0,0.00000000
+5 cores clear,8-solo2,15,This PR,42.78086498,0,0.00000000
+5 cores clear,8-solo2,16,This PR,42.13584960,0,0.00000000
+5 cores clear,8-solo2,17,This PR,45.94695941,0,0.00000000
+5 cores clear,8-solo2,18,This PR,42.46349260,0,0.00000000
+5 cores clear,8-solo2,19,This PR,42.56668687,0,0.00000000
+5 cores clear,8-solo2,20,This PR,42.32622683,0,0.00000000
+5 cores clear,8-solo2,21,This PR,41.85893759,0,0.00000000
+5 cores clear,8-solo2,22,This PR,42.48202592,0,0.00000000
+5 cores clear,8-solo2,23,This PR,43.95285994,0,0.00000000
+5 cores clear,8-solo2,24,This PR,42.99062118,0,0.00000000
+5 cores clear,8-solo2,25,This PR,42.75545478,0,0.00000000
+5 cores clear,8-solo2,26,This PR,43.03681850,0,0.00000000
+5 cores clear,8-solo2,27,This PR,42.49298945,0,0.00000000
+5 cores clear,8-solo2,28,This PR,43.15153509,0,0.00000000
+5 cores clear,8-solo2,29,This PR,42.25461930,0,0.00000000
+5 cores clear,8-solo2,30,This PR,42.86815226,0,0.00000000
+5 cores clear,8-solo2,31,This PR,41.93168506,0,0.00000000
+5 cores clear,8-solo2,32,This PR,42.35929996,0,0.00000000
+5 cores clear,8-solo2,33,This PR,42.89080203,0,0.00000000
+5 cores clear,8-solo2,34,This PR,43.79449785,0,0.00000000
+5 cores clear,8-solo2,35,This PR,43.13690960,0,0.00000000
+5 cores clear,8-solo2,36,This PR,44.73706707,0,0.00000000
+5 cores clear,8-solo2,37,This PR,43.01120713,0,0.00000000
+5 cores clear,8-solo2,38,This PR,43.01057383,0,0.00000000
+5 cores clear,8-solo2,39,This PR,41.51103273,0,0.00000000
+5 cores clear,8-solo2,40,This PR,41.82749987,0,0.00000000
+5 cores clear,8-solo2,41,This PR,42.83367097,0,0.00000000
+5 cores clear,8-solo2,42,This PR,42.12382436,0,0.00000000
+5 cores clear,8-solo2,43,This PR,41.79398715,0,0.00000000
+5 cores clear,8-solo2,44,This PR,43.05836558,0,0.00000000
+5 cores clear,8-solo2,45,This PR,46.34968936,0,0.00000000
+5 cores clear,8-solo2,46,This PR,52.27461085,0,0.00000000
+5 cores clear,8-solo2,47,This PR,41.72182828,0,0.00000000
+5 cores clear,8-solo2,48,This PR,41.46890342,0,0.00000000
+5 cores clear,8-solo2,49,This PR,47.05393314,0,0.00000000
+5 cores clear,8-solo2,50,This PR,44.44205761,0,0.00000000
+5 cores clear,8-solo2,51,This PR,46.14353180,0,0.00000000
+5 cores clear,8-solo2,52,This PR,42.37499833,0,0.00000000
+4 cores contended,9-classic,1,This PR,43.43760759,0,0.00000000
+4 cores contended,9-classic,2,This PR,61.90437824,0,0.00000000
+4 cores contended,9-classic,3,This PR,341.04513749,0,0.00000000
+4 cores contended,9-classic,4,This PR,340.69164097,0,0.00000000
+4 cores contended,9-classic,5,This PR,219.83890235,0,0.00000000
+4 cores contended,9-classic,6,This PR,343.24258938,0,0.00000000
+4 cores contended,9-classic,7,This PR,132.99895823,0,0.00000000
+4 cores contended,9-classic,8,This PR,340.75468034,0,0.00000000
+4 cores contended,9-classic,9,This PR,42.33541340,0,0.00000000
+4 cores contended,9-classic,10,This PR,61.78590655,0,0.00000000
+4 cores contended,9-classic,11,This PR,80.41150868,0,0.00000000
+4 cores contended,9-classic,12,This PR,77.03530416,0,0.00000000
+4 cores contended,9-classic,13,This PR,41.62903875,0,0.00000000
+4 cores contended,9-classic,14,This PR,43.33914444,0,0.00000000
+4 cores contended,9-classic,15,This PR,41.39377922,0,0.00000000
+4 cores contended,9-classic,16,This PR,42.59812087,0,0.00000000
+4 cores contended,9-classic,17,This PR,41.50998592,0,0.00000000
+4 cores contended,9-classic,18,This PR,185.75154617,0,0.00000000
+4 cores contended,9-classic,19,This PR,80.77068254,0,0.00000000
+4 cores contended,9-classic,20,This PR,100.48472509,0,0.00000000
+4 cores contended,9-classic,21,This PR,44.06249151,0,0.00000000
+4 cores contended,9-classic,22,This PR,227.95084119,0,0.00000000
+4 cores contended,9-classic,23,This PR,303.16859856,0,0.00000000
+4 cores contended,9-classic,24,This PR,67.36373156,0,0.00000000
+4 cores contended,9-classic,25,This PR,342.75993705,0,0.00000000
+4 cores contended,9-classic,26,This PR,343.66416931,0,0.00000000
+4 cores contended,9-classic,27,This PR,186.12045050,0,0.00000000
+4 cores contended,9-classic,28,This PR,345.59747204,0,0.00000000
+4 cores contended,9-classic,29,This PR,340.44504166,0,0.00000000
+4 cores contended,9-classic,30,This PR,344.10308674,0,0.00000000
+4 cores contended,9-classic,31,This PR,44.17815059,0,0.00000000
+4 cores contended,9-classic,32,This PR,293.08820516,0,0.00000000
+4 cores contended,9-classic,33,This PR,78.70329916,0,0.00000000
+4 cores contended,9-classic,34,This PR,281.10683337,0,0.00000000
+4 cores contended,9-classic,35,This PR,270.17267421,0,0.00000000
+4 cores contended,9-classic,36,This PR,95.94540671,0,0.00000000
+4 cores contended,9-classic,37,This PR,342.76471287,0,0.00000000
+4 cores contended,9-classic,38,This PR,343.82892400,0,0.00000000
+4 cores contended,9-classic,39,This PR,43.51880774,0,0.00000000
+4 cores contended,9-classic,40,This PR,197.54439965,0,0.00000000
+4 cores contended,9-classic,41,This PR,83.88091251,0,0.00000000
+4 cores contended,9-classic,42,This PR,290.91294110,0,0.00000000
+4 cores contended,9-classic,43,This PR,79.57917452,0,0.00000000
+4 cores contended,9-classic,44,This PR,329.50425148,0,0.00000000
+4 cores contended,9-classic,45,This PR,41.78556427,0,0.00000000
+4 cores contended,9-classic,46,This PR,202.75843889,0,0.00000000
+4 cores contended,9-classic,47,This PR,43.39585826,0,0.00000000
+4 cores contended,9-classic,48,This PR,42.90199280,0,0.00000000
+5 cores clear,9-solo,1,This PR,43.54102910,0,0.00000000
+5 cores clear,9-solo,2,This PR,45.40302232,0,0.00000000
+5 cores clear,9-solo,3,This PR,42.32314602,0,0.00000000
+5 cores clear,9-solo,4,This PR,45.26783898,0,0.00000000
+5 cores clear,9-solo,5,This PR,89.79542181,0,0.00000000
+5 cores clear,9-solo,6,This PR,44.98196021,0,0.00000000
+5 cores clear,9-solo,7,This PR,42.15085506,0,0.00000000
+5 cores clear,9-solo,8,This PR,43.06611419,0,0.00000000
+5 cores clear,9-solo,9,This PR,41.79074615,0,0.00000000
+5 cores clear,9-solo,10,This PR,42.24235937,0,0.00000000
+5 cores clear,9-solo,11,This PR,44.36857626,0,0.00000000
+5 cores clear,9-solo,12,This PR,43.60980541,0,0.00000000
+5 cores clear,9-solo,13,This PR,42.85018146,0,0.00000000
+5 cores clear,9-solo,14,This PR,43.10709238,0,0.00000000
+5 cores clear,9-solo,15,This PR,42.50593856,0,0.00000000
+5 cores clear,9-solo,16,This PR,42.51746833,0,0.00000000
+5 cores clear,9-solo,17,This PR,42.97661036,0,0.00000000
+5 cores clear,9-solo,18,This PR,43.47132146,0,0.00000000
+5 cores clear,9-solo,19,This PR,60.61817333,0,0.00000000
+5 cores clear,9-solo,20,This PR,45.16972229,0,0.00000000
+5 cores clear,9-solo,21,This PR,44.34899613,0,0.00000000
+5 cores clear,9-solo,22,This PR,44.04707626,0,0.00000000
+5 cores clear,9-solo,23,This PR,43.24129969,0,0.00000000
+5 cores clear,9-solo,24,This PR,43.89177635,0,0.00000000
+5 cores clear,9-solo,25,This PR,44.15417463,0,0.00000000
+5 cores clear,9-solo,26,This PR,43.42984036,0,0.00000000
+5 cores clear,9-solo,27,This PR,42.52418876,0,0.00000000
+5 cores clear,9-solo,28,This PR,43.11705753,0,0.00000000
+5 cores clear,9-solo,29,This PR,43.83081570,0,0.00000000
+5 cores clear,9-solo,30,This PR,45.30541971,0,0.00000000
+5 cores clear,9-solo,31,This PR,43.67943108,0,0.00000000
+5 cores clear,9-solo,32,This PR,42.61893034,0,0.00000000
+5 cores clear,9-solo,33,This PR,41.81237891,0,0.00000000
+5 cores clear,9-solo,34,This PR,43.14722493,0,0.00000000
+5 cores clear,9-solo,35,This PR,42.80370474,0,0.00000000
+5 cores clear,9-solo,36,This PR,43.20653528,0,0.00000000
+5 cores clear,9-solo,37,This PR,43.21572557,0,0.00000000
+5 cores clear,9-solo,38,This PR,43.30882430,0,0.00000000
+5 cores clear,9-solo,39,This PR,54.99401689,0,0.00000000
+5 cores clear,9-solo,40,This PR,52.40657926,0,0.00000000
+5 cores clear,9-solo,41,This PR,43.54311153,0,0.00000000
+5 cores clear,9-solo,42,This PR,42.20921919,0,0.00000000
+5 cores clear,9-solo,43,This PR,42.35445336,0,0.00000000
+5 cores clear,9-solo,44,This PR,43.27148199,0,0.00000000
+5 cores clear,9-solo,45,This PR,41.78171605,0,0.00000000
+5 cores clear,9-solo,46,This PR,46.03917152,0,0.00000000
+5 cores clear,9-solo,47,This PR,45.00702024,0,0.00000000
+5 cores clear,9-solo,48,This PR,43.59677434,0,0.00000000
+5 cores clear,9-solo,49,This PR,43.17735136,0,0.00000000
+5 cores clear,9-solo,50,This PR,46.13312334,0,0.00000000
+5 cores clear,9-solo,51,This PR,43.62195730,0,0.00000000
+5 cores clear,9-solo,52,This PR,43.44939813,0,0.00000000
+5 cores clear,9-solo2,1,This PR,42.08634794,0,0.00000000
+5 cores clear,9-solo2,2,This PR,41.38676822,0,0.00000000
+5 cores clear,9-solo2,3,This PR,41.95485637,0,0.00000000
+5 cores clear,9-solo2,4,This PR,42.47247800,0,0.00000000
+5 cores clear,9-solo2,5,This PR,42.83985496,0,0.00000000
+5 cores clear,9-solo2,6,This PR,42.72242263,0,0.00000000
+5 cores clear,9-solo2,7,This PR,42.17866808,0,0.00000000
+5 cores clear,9-solo2,8,This PR,41.18766636,0,0.00000000
+5 cores clear,9-solo2,9,This PR,41.85707122,0,0.00000000
+5 cores clear,9-solo2,10,This PR,42.24674404,0,0.00000000
+5 cores clear,9-solo2,11,This PR,41.75863042,0,0.00000000
+5 cores clear,9-solo2,12,This PR,48.13331366,0,0.00000000
+5 cores clear,9-solo2,13,This PR,46.17430642,0,0.00000000
+5 cores clear,9-solo2,14,This PR,45.65751925,0,0.00000000
+5 cores clear,9-solo2,15,This PR,42.50673950,0,0.00000000
+5 cores clear,9-solo2,16,This PR,42.24490002,0,0.00000000
+5 cores clear,9-solo2,17,This PR,43.99918020,0,0.00000000
+5 cores clear,9-solo2,18,This PR,43.00946370,0,0.00000000
+5 cores clear,9-solo2,19,This PR,42.09356382,0,0.00000000
+5 cores clear,9-solo2,20,This PR,50.08130893,0,0.00000000
+5 cores clear,9-solo2,21,This PR,43.56015474,0,0.00000000
+5 cores clear,9-solo2,22,This PR,42.37087443,0,0.00000000
+5 cores clear,9-solo2,23,This PR,43.02467778,0,0.00000000
+5 cores clear,9-solo2,24,This PR,40.90322554,0,0.00000000
+5 cores clear,9-solo2,25,This PR,44.11779344,0,0.00000000
+5 cores clear,9-solo2,26,This PR,43.81817207,0,0.00000000
+5 cores clear,9-solo2,27,This PR,43.78141835,0,0.00000000
+5 cores clear,9-solo2,28,This PR,45.09056360,0,0.00000000
+5 cores clear,9-solo2,29,This PR,45.72064430,0,0.00000000
+5 cores clear,9-solo2,30,This PR,44.60628331,0,0.00000000
+5 cores clear,9-solo2,31,This PR,43.20207611,0,0.00000000
+5 cores clear,9-solo2,32,This PR,42.56545007,0,0.00000000
+5 cores clear,9-solo2,33,This PR,42.68543795,0,0.00000000
+5 cores clear,9-solo2,34,This PR,43.89175400,0,0.00000000
+5 cores clear,9-solo2,35,This PR,42.26770997,0,0.00000000
+5 cores clear,9-solo2,36,This PR,42.18552634,0,0.00000000
+5 cores clear,9-solo2,37,This PR,45.10290548,0,0.00000000
+5 cores clear,9-solo2,38,This PR,42.33400896,0,0.00000000
+5 cores clear,9-solo2,39,This PR,40.99563509,0,0.00000000
+5 cores clear,9-solo2,40,This PR,42.85965115,0,0.00000000
+5 cores clear,9-solo2,41,This PR,45.17728463,0,0.00000000
+5 cores clear,9-solo2,42,This PR,41.60801694,0,0.00000000
+5 cores clear,9-solo2,43,This PR,42.92924702,0,0.00000000
+5 cores clear,9-solo2,44,This PR,42.11892188,0,0.00000000
+5 cores clear,9-solo2,45,This PR,42.54194349,0,0.00000000
+5 cores clear,9-solo2,46,This PR,42.43285581,0,0.00000000
+5 cores clear,9-solo2,47,This PR,42.65500978,0,0.00000000
+5 cores clear,9-solo2,48,This PR,41.67586938,0,0.00000000
+5 cores clear,9-solo2,49,This PR,41.94986448,0,0.00000000
+5 cores clear,9-solo2,50,This PR,42.18090326,0,0.00000000
+5 cores clear,9-solo2,51,This PR,41.88391194,0,0.00000000
+5 cores clear,9-solo2,52,This PR,43.77643019,0,0.00000000
