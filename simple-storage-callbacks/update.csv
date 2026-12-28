@@ -1,0 +1,261 @@
+placement,variant,pass,call,update_ms,writer_full_gc
+Pinned to distinct cores,main,1,1,47.392575,0
+Pinned to distinct cores,main,1,2,51.04498,0
+Pinned to distinct cores,main,1,3,50.556245,0
+Pinned to distinct cores,main,1,4,47.090685,0
+Pinned to distinct cores,main,1,5,46.39492,0
+Pinned to distinct cores,main,1,6,46.484275,0
+Pinned to distinct cores,main,1,7,47.883977,0
+Pinned to distinct cores,main,1,8,47.370149,0
+Pinned to distinct cores,main,1,9,51.303179,0
+Pinned to distinct cores,main,1,10,46.448562,0
+Pinned to distinct cores,main,1,11,49.663173,0
+Pinned to distinct cores,main,1,12,44.5079,0
+Pinned to distinct cores,main,1,13,45.723145,0
+Pinned to distinct cores,once,1,1,25.4978,0
+Pinned to distinct cores,once,1,2,26.095787,0
+Pinned to distinct cores,once,1,3,26.759503,0
+Pinned to distinct cores,once,1,4,25.912332,0
+Pinned to distinct cores,once,1,5,26.697453,0
+Pinned to distinct cores,once,1,6,27.182071,0
+Pinned to distinct cores,once,1,7,27.62653,0
+Pinned to distinct cores,once,1,8,26.99326,0
+Pinned to distinct cores,once,1,9,28.444818,0
+Pinned to distinct cores,once,1,10,27.465724,0
+Pinned to distinct cores,once,1,11,27.049882,0
+Pinned to distinct cores,once,1,12,26.553544,0
+Pinned to distinct cores,once,1,13,26.676425,0
+Pinned to distinct cores,main,2,1,45.380112,0
+Pinned to distinct cores,main,2,2,44.082345,0
+Pinned to distinct cores,main,2,3,43.643168,0
+Pinned to distinct cores,main,2,4,44.716406,0
+Pinned to distinct cores,main,2,5,44.880263,0
+Pinned to distinct cores,main,2,6,48.572053,0
+Pinned to distinct cores,main,2,7,45.423899,0
+Pinned to distinct cores,main,2,8,45.545107,0
+Pinned to distinct cores,main,2,9,46.886179,0
+Pinned to distinct cores,main,2,10,47.504434,0
+Pinned to distinct cores,main,2,11,46.056893,0
+Pinned to distinct cores,main,2,12,46.546829,0
+Pinned to distinct cores,main,2,13,46.187963,0
+Pinned to distinct cores,once,2,1,27.135177,0
+Pinned to distinct cores,once,2,2,27.765063,0
+Pinned to distinct cores,once,2,3,27.012685,0
+Pinned to distinct cores,once,2,4,27.591055,0
+Pinned to distinct cores,once,2,5,31.076537,0
+Pinned to distinct cores,once,2,6,27.862744,0
+Pinned to distinct cores,once,2,7,27.627339,0
+Pinned to distinct cores,once,2,8,26.230111,0
+Pinned to distinct cores,once,2,9,27.214852,0
+Pinned to distinct cores,once,2,10,27.356003,0
+Pinned to distinct cores,once,2,11,27.393494,0
+Pinned to distinct cores,once,2,12,28.271543,0
+Pinned to distinct cores,once,2,13,28.110835,0
+Pinned to sibling CPUs,main,1,1,59.789258,0
+Pinned to sibling CPUs,main,1,2,57.950188,0
+Pinned to sibling CPUs,main,1,3,58.292456,0
+Pinned to sibling CPUs,main,1,4,59.163011,0
+Pinned to sibling CPUs,main,1,5,172.627925,1
+Pinned to sibling CPUs,main,1,6,58.276037,0
+Pinned to sibling CPUs,main,1,7,62.453384,0
+Pinned to sibling CPUs,main,1,8,58.945047,0
+Pinned to sibling CPUs,main,1,9,58.687808,0
+Pinned to sibling CPUs,main,1,10,59.056739,0
+Pinned to sibling CPUs,main,1,11,59.130509,0
+Pinned to sibling CPUs,main,1,12,58.980872,0
+Pinned to sibling CPUs,main,1,13,60.99231,0
+Pinned to sibling CPUs,once,1,1,29.875232,0
+Pinned to sibling CPUs,once,1,2,28.866978,0
+Pinned to sibling CPUs,once,1,3,28.907148,0
+Pinned to sibling CPUs,once,1,4,29.21595,0
+Pinned to sibling CPUs,once,1,5,29.683401,0
+Pinned to sibling CPUs,once,1,6,28.459256,0
+Pinned to sibling CPUs,once,1,7,29.948776,0
+Pinned to sibling CPUs,once,1,8,29.62068,0
+Pinned to sibling CPUs,once,1,9,29.133412,0
+Pinned to sibling CPUs,once,1,10,29.250777,0
+Pinned to sibling CPUs,once,1,11,29.51445,0
+Pinned to sibling CPUs,once,1,12,29.115552,0
+Pinned to sibling CPUs,once,1,13,28.601183,0
+Pinned to sibling CPUs,main,2,1,59.753923,0
+Pinned to sibling CPUs,main,2,2,58.608634,0
+Pinned to sibling CPUs,main,2,3,58.220049,0
+Pinned to sibling CPUs,main,2,4,62.497601,0
+Pinned to sibling CPUs,main,2,5,59.629083,0
+Pinned to sibling CPUs,main,2,6,58.442386,0
+Pinned to sibling CPUs,main,2,7,60.248476,0
+Pinned to sibling CPUs,main,2,8,58.559625,0
+Pinned to sibling CPUs,main,2,9,59.21537,0
+Pinned to sibling CPUs,main,2,10,59.826856,0
+Pinned to sibling CPUs,main,2,11,59.8256,0
+Pinned to sibling CPUs,main,2,12,58.815356,0
+Pinned to sibling CPUs,main,2,13,65.300873,0
+Pinned to sibling CPUs,once,2,1,28.633091,0
+Pinned to sibling CPUs,once,2,2,28.5902,0
+Pinned to sibling CPUs,once,2,3,28.580682,0
+Pinned to sibling CPUs,once,2,4,29.913837,0
+Pinned to sibling CPUs,once,2,5,28.792464,0
+Pinned to sibling CPUs,once,2,6,30.697583,0
+Pinned to sibling CPUs,once,2,7,29.099195,0
+Pinned to sibling CPUs,once,2,8,29.177768,0
+Pinned to sibling CPUs,once,2,9,29.356819,0
+Pinned to sibling CPUs,once,2,10,29.97992,0
+Pinned to sibling CPUs,once,2,11,31.030246,0
+Pinned to sibling CPUs,once,2,12,30.882467,0
+Pinned to sibling CPUs,once,2,13,30.446489,0
+"NUMA-local, SMT available",main,1,1,44.383423,0
+"NUMA-local, SMT available",main,1,2,44.972306,0
+"NUMA-local, SMT available",main,1,3,43.915834,0
+"NUMA-local, SMT available",main,1,4,44.015049,0
+"NUMA-local, SMT available",main,1,5,44.034353,0
+"NUMA-local, SMT available",main,1,6,43.968159,0
+"NUMA-local, SMT available",main,1,7,43.430433,0
+"NUMA-local, SMT available",main,1,8,46.699252,0
+"NUMA-local, SMT available",main,1,9,44.485103,0
+"NUMA-local, SMT available",main,1,10,44.182145,0
+"NUMA-local, SMT available",main,1,11,47.216008,0
+"NUMA-local, SMT available",main,1,12,46.024712,0
+"NUMA-local, SMT available",main,1,13,46.222942,0
+"NUMA-local, SMT available",once,1,1,28.468749,0
+"NUMA-local, SMT available",once,1,2,29.039278,0
+"NUMA-local, SMT available",once,1,3,27.990671,0
+"NUMA-local, SMT available",once,1,4,27.361828,0
+"NUMA-local, SMT available",once,1,5,27.220705,0
+"NUMA-local, SMT available",once,1,6,26.648036,0
+"NUMA-local, SMT available",once,1,7,26.476892,0
+"NUMA-local, SMT available",once,1,8,29.050683,0
+"NUMA-local, SMT available",once,1,9,27.869792,0
+"NUMA-local, SMT available",once,1,10,28.154443,0
+"NUMA-local, SMT available",once,1,11,27.204768,0
+"NUMA-local, SMT available",once,1,12,28.98199,0
+"NUMA-local, SMT available",once,1,13,28.413124,0
+"NUMA-local, SMT available",main,2,1,47.494728,0
+"NUMA-local, SMT available",main,2,2,46.254715,0
+"NUMA-local, SMT available",main,2,3,46.335816,0
+"NUMA-local, SMT available",main,2,4,47.233667,0
+"NUMA-local, SMT available",main,2,5,44.847249,0
+"NUMA-local, SMT available",main,2,6,45.333023,0
+"NUMA-local, SMT available",main,2,7,46.255981,0
+"NUMA-local, SMT available",main,2,8,46.226745,0
+"NUMA-local, SMT available",main,2,9,46.968888,0
+"NUMA-local, SMT available",main,2,10,47.835035,0
+"NUMA-local, SMT available",main,2,11,45.976658,0
+"NUMA-local, SMT available",main,2,12,46.062361,0
+"NUMA-local, SMT available",main,2,13,47.522392,0
+"NUMA-local, SMT available",once,2,1,28.538898,0
+"NUMA-local, SMT available",once,2,2,28.486329,0
+"NUMA-local, SMT available",once,2,3,28.195319,0
+"NUMA-local, SMT available",once,2,4,28.673384,0
+"NUMA-local, SMT available",once,2,5,28.280666,0
+"NUMA-local, SMT available",once,2,6,27.965181,0
+"NUMA-local, SMT available",once,2,7,28.376071,0
+"NUMA-local, SMT available",once,2,8,28.808688,0
+"NUMA-local, SMT available",once,2,9,28.219177,0
+"NUMA-local, SMT available",once,2,10,28.763227,0
+"NUMA-local, SMT available",once,2,11,28.174725,0
+"NUMA-local, SMT available",once,2,12,28.05191,0
+"NUMA-local, SMT available",once,2,13,28.113316,0
+"NUMA-local, one CPU per core",main,1,1,45.403187,0
+"NUMA-local, one CPU per core",main,1,2,44.42424,0
+"NUMA-local, one CPU per core",main,1,3,45.268215,0
+"NUMA-local, one CPU per core",main,1,4,44.449406,0
+"NUMA-local, one CPU per core",main,1,5,45.483724,0
+"NUMA-local, one CPU per core",main,1,6,45.984275,0
+"NUMA-local, one CPU per core",main,1,7,44.486101,0
+"NUMA-local, one CPU per core",main,1,8,45.011009,0
+"NUMA-local, one CPU per core",main,1,9,45.544007,0
+"NUMA-local, one CPU per core",main,1,10,45.082678,0
+"NUMA-local, one CPU per core",main,1,11,44.94653,0
+"NUMA-local, one CPU per core",main,1,12,45.557064,0
+"NUMA-local, one CPU per core",main,1,13,45.797255,0
+"NUMA-local, one CPU per core",once,1,1,26.970678,0
+"NUMA-local, one CPU per core",once,1,2,27.299087,0
+"NUMA-local, one CPU per core",once,1,3,26.597304,0
+"NUMA-local, one CPU per core",once,1,4,27.593113,0
+"NUMA-local, one CPU per core",once,1,5,26.953938,0
+"NUMA-local, one CPU per core",once,1,6,27.198392,0
+"NUMA-local, one CPU per core",once,1,7,27.164453,0
+"NUMA-local, one CPU per core",once,1,8,26.91434,0
+"NUMA-local, one CPU per core",once,1,9,26.937828,0
+"NUMA-local, one CPU per core",once,1,10,27.831943,0
+"NUMA-local, one CPU per core",once,1,11,27.224591,0
+"NUMA-local, one CPU per core",once,1,12,26.712552,0
+"NUMA-local, one CPU per core",once,1,13,26.884388,0
+"NUMA-local, one CPU per core",main,2,1,45.897648,0
+"NUMA-local, one CPU per core",main,2,2,45.4817,0
+"NUMA-local, one CPU per core",main,2,3,46.476998,0
+"NUMA-local, one CPU per core",main,2,4,48.072362,0
+"NUMA-local, one CPU per core",main,2,5,44.855754,0
+"NUMA-local, one CPU per core",main,2,6,44.657979,0
+"NUMA-local, one CPU per core",main,2,7,45.730712,0
+"NUMA-local, one CPU per core",main,2,8,44.068829,0
+"NUMA-local, one CPU per core",main,2,9,44.386815,0
+"NUMA-local, one CPU per core",main,2,10,44.890834,0
+"NUMA-local, one CPU per core",main,2,11,44.43008,0
+"NUMA-local, one CPU per core",main,2,12,44.878902,0
+"NUMA-local, one CPU per core",main,2,13,46.188565,0
+"NUMA-local, one CPU per core",once,2,1,27.1804,0
+"NUMA-local, one CPU per core",once,2,2,27.386309,0
+"NUMA-local, one CPU per core",once,2,3,26.564512,0
+"NUMA-local, one CPU per core",once,2,4,27.409728,0
+"NUMA-local, one CPU per core",once,2,5,27.280511,0
+"NUMA-local, one CPU per core",once,2,6,27.150368,0
+"NUMA-local, one CPU per core",once,2,7,26.934688,0
+"NUMA-local, one CPU per core",once,2,8,26.36704,0
+"NUMA-local, one CPU per core",once,2,9,26.243796,0
+"NUMA-local, one CPU per core",once,2,10,26.722446,0
+"NUMA-local, one CPU per core",once,2,11,26.032859,0
+"NUMA-local, one CPU per core",once,2,12,26.8302,0
+"NUMA-local, one CPU per core",once,2,13,28.048105,0
+"Separate core sets, one CPU per core",main,1,1,45.511137,0
+"Separate core sets, one CPU per core",main,1,2,43.516455,0
+"Separate core sets, one CPU per core",main,1,3,45.243983,0
+"Separate core sets, one CPU per core",main,1,4,45.407842,0
+"Separate core sets, one CPU per core",main,1,5,44.08781,0
+"Separate core sets, one CPU per core",main,1,6,45.020777,0
+"Separate core sets, one CPU per core",main,1,7,45.794695,0
+"Separate core sets, one CPU per core",main,1,8,44.851776,0
+"Separate core sets, one CPU per core",main,1,9,44.288688,0
+"Separate core sets, one CPU per core",main,1,10,45.583431,0
+"Separate core sets, one CPU per core",main,1,11,45.195494,0
+"Separate core sets, one CPU per core",main,1,12,44.917137,0
+"Separate core sets, one CPU per core",main,1,13,45.868505,0
+"Separate core sets, one CPU per core",once,1,1,27.99015,0
+"Separate core sets, one CPU per core",once,1,2,27.938795,0
+"Separate core sets, one CPU per core",once,1,3,27.003936,0
+"Separate core sets, one CPU per core",once,1,4,26.888202,0
+"Separate core sets, one CPU per core",once,1,5,28.141392,0
+"Separate core sets, one CPU per core",once,1,6,28.213652,0
+"Separate core sets, one CPU per core",once,1,7,28.672328,0
+"Separate core sets, one CPU per core",once,1,8,27.217726,0
+"Separate core sets, one CPU per core",once,1,9,28.365525,0
+"Separate core sets, one CPU per core",once,1,10,27.156106,0
+"Separate core sets, one CPU per core",once,1,11,28.537314,0
+"Separate core sets, one CPU per core",once,1,12,27.776371,0
+"Separate core sets, one CPU per core",once,1,13,27.752566,0
+"Separate core sets, one CPU per core",main,2,1,45.31802,0
+"Separate core sets, one CPU per core",main,2,2,45.33161,0
+"Separate core sets, one CPU per core",main,2,3,44.729163,0
+"Separate core sets, one CPU per core",main,2,4,48.557442,0
+"Separate core sets, one CPU per core",main,2,5,44.675271,0
+"Separate core sets, one CPU per core",main,2,6,44.116817,0
+"Separate core sets, one CPU per core",main,2,7,44.655009,0
+"Separate core sets, one CPU per core",main,2,8,43.909172,0
+"Separate core sets, one CPU per core",main,2,9,44.964892,0
+"Separate core sets, one CPU per core",main,2,10,45.753478,0
+"Separate core sets, one CPU per core",main,2,11,44.262603,0
+"Separate core sets, one CPU per core",main,2,12,44.156443,0
+"Separate core sets, one CPU per core",main,2,13,45.043316,0
+"Separate core sets, one CPU per core",once,2,1,27.171482,0
+"Separate core sets, one CPU per core",once,2,2,28.7064,0
+"Separate core sets, one CPU per core",once,2,3,27.032454,0
+"Separate core sets, one CPU per core",once,2,4,26.132155,0
+"Separate core sets, one CPU per core",once,2,5,26.113376,0
+"Separate core sets, one CPU per core",once,2,6,26.718856,0
+"Separate core sets, one CPU per core",once,2,7,26.017478,0
+"Separate core sets, one CPU per core",once,2,8,26.314049,0
+"Separate core sets, one CPU per core",once,2,9,26.926406,0
+"Separate core sets, one CPU per core",once,2,10,27.350348,0
+"Separate core sets, one CPU per core",once,2,11,26.888356,0
+"Separate core sets, one CPU per core",once,2,12,27.530013,0
+"Separate core sets, one CPU per core",once,2,13,29.122693,0
