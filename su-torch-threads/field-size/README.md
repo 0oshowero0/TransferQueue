@@ -1,0 +1,9 @@
+# Storage worker threads by field size
+
+Two hosts with four SimpleStorage units (SUs) each, two SUs per NUMA node. TransferQueue revision `232c40f`, Rust Controller, 512 rows, 15 equal-sized float32 fields. The writer and reader ran on opposite hosts. The benchmark set PyTorch intra-op threads on the running workers. Each block used three PUT warm-ups and two GET warm-ups followed by five measured calls per operation. The GET timer stopped when the result was available. Each block checked the last read against the input outside the timer.
+
+- `column_mib` measures one field on one SU, in MiB. Multiply by 120 to get the full batch size. The staging window is 32 MiB per SU.
+- `4c2t` gives an SU both hardware threads on each of four physical cores. `8c1t` gives it one hardware thread on each of eight cores. No two SUs shared a physical core. Client and controller cores were separate.
+- [calls.csv](calls.csv) has 2,400 measured calls. Latency is in milliseconds. SU times include window unpacking during PUT or staging during GET. They exclude network transfers and can overlap across SUs. The GC counter covers the calling actor only.
+- [pairs.csv](pairs.csv) compares medians of five calls per thread count in a fresh process. `first` records the thread count tested first. The two orders have equal weight at each size. Runs x, y and z cover the base matrix, intermediate sizes and additional repeats near the crossover. The suffixes 1 and 2 reverse both size and thread order.
+- [summary.csv](summary.csv) uses `paired_median_pct` for the [figure](put-by-column.png). For each pair calculate 100 × (median at 4 threads / median at 8 threads − 1), then take the median across pairs. Positive values mean higher latency at four threads. The separate `time%` column pools all calls for each setting before computing the change.

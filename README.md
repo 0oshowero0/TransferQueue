@@ -5,8 +5,10 @@ Pull requests link to files in this branch by commit ID. Keep `pr-assets` when d
 | Experiment | Data |
 | --- | --- |
 | [SimpleStorage UPDATE replies](simple-storage-update-replies) | [Writer replay](simple-storage-update-replies/writer.csv) · [Sender encoding](simple-storage-update-replies/sender.csv) |
+| [SimpleStorage callback encoding](simple-storage-callbacks/boundary) | [Local replay](simple-storage-callbacks/boundary/samples.csv) · [Summary](simple-storage-callbacks/boundary/summary.csv) |
 | [SimpleStorage callbacks](simple-storage-callbacks) | [Two-host UPDATE](simple-storage-callbacks/update.csv) · [Local calls](simple-storage-callbacks/local-calls.csv) · [Local summary](simple-storage-callbacks/local.csv) |
 | [ZMQ jagged writes](zmq-jagged-write) | [PUT and UPDATE](zmq-jagged-write/writes.csv) · [Thread sweep](zmq-jagged-write/threads.csv) |
+| [Eight-SU field size sweep](su-torch-threads/field-size) | [Actor calls](su-torch-threads/field-size/calls.csv) · [Paired runs](su-torch-threads/field-size/pairs.csv) · [Summary](su-torch-threads/field-size/summary.csv) |
 | [Storage worker thread limits](su-torch-threads) | [Two-host measurements](su-torch-threads/calls.csv) |
 | [Jagged writes](jagged-writes-291) | [Calls](jagged-writes-291/calls.csv) · [Summary](jagged-writes-291/summary.csv) |
 | [Batch metadata decoding](batch-meta-typed) | [GET](batch-meta-typed/get.csv) · [Metadata](batch-meta-typed/metadata.csv) |
