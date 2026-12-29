@@ -1,0 +1,15 @@
+import_ms 169.12
+readonly False trial 0 506.2229
+readonly False trial 1 0.0158
+readonly True trial 0 186.7218
+readonly True trial 1 0.0218
+import_ms 155.155
+readonly False trial 0 288.637
+readonly False trial 1 0.0157
+readonly True trial 0 3.0796
+readonly True trial 1 0.0136
+import_ms 154.647
+readonly False trial 0 290.6376
+readonly False trial 1 0.0124
+readonly True trial 0 3.0813
+readonly True trial 1 0.0166

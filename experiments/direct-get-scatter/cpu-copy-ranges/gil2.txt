@@ -1,0 +1,6 @@
+2.4.6 structured effective cpus 1.0
+2.4.6 uint8 effective cpus 2.0
+2.4.6 structured effective cpus 0.99
+2.4.6 uint8 effective cpus 1.94
+2.4.6 structured effective cpus 0.98
+2.4.6 uint8 effective cpus 1.94

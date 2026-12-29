@@ -1,0 +1,5 @@
+3.11.2 2.4.6
+16 invalid calls rejected before writes, plus empty and repeated-source cases
+300 randomized multi-window gather/scatter pairs passed
+8 workers writing interleaved disjoint blocks, sentinel bytes checked
+64-bit offsets past 2 GiB passed

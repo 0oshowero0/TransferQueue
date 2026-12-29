@@ -1,0 +1,6 @@
+1.26.0 2147483646 -2147483648
+1.26.0 2147483648 ValueError integer won't fit into a C int
+1.26.0 2147483655 ValueError integer won't fit into a C int
+2.4.6 2147483646 -2147483648
+2.4.6 2147483648 ValueError integer won't fit into a C int
+2.4.6 2147483655 ValueError integer won't fit into a C int

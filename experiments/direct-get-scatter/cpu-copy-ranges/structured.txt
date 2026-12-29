@@ -1,0 +1,6 @@
+numpy 1.26.0
+rows 256 mean 256 dtype_setup_us 159.5 copy_us 61.0 both_us 212.0 mv_us 74.7
+rows 512 mean 1024 dtype_setup_us 330.3 copy_us 135.8 both_us 468.5 mv_us 158.9
+rows 512 mean 16384 dtype_setup_us 333.8 copy_us 739.5 both_us 1081.5 mv_us 734.1
+rows 32 mean 262144 dtype_setup_us 21.5 copy_us 710.8 both_us 738.8 mv_us 712.3
+rows 4096 mean 256 dtype_setup_us 2980.6 copy_us 1105.7 both_us 4077.2 mv_us 1183.3

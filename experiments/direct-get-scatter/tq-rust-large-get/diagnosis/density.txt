@@ -1,0 +1,14 @@
+Each row 256KiB, 512 rows. 7 rounds median. Milliseconds.
+pages per row, faults memcpy rep avx2 chunk2k rep4k
+0 0 12.27 12.35 12.49 13.17 12.21
+1 512 12.85 12.67 13.38 14.19 13.04
+4 2048 15.06 15.47 14.3 15.76 15.0
+16 8192 23.78 24.17 21.46 22.05 21.31
+32 16384 34.4 34.29 28.1 29.8 29.67
+48 24576 47.91 46.39 38.68 36.8 40.75
+64 32768 56.97 57.91 45.25 43.84 46.05
+memcpy ns per fault 1375.8 base ms 12.85 R2 0.982
+rep ns per fault 1410.6 base ms 12.66 R2 0.982
+avx2 ns per fault 1024.8 base ms 13.05 R2 0.944
+chunk2k ns per fault 903.5 base ms 14.33 R2 0.977
+rep4k ns per fault 1069.5 base ms 13.03 R2 0.967

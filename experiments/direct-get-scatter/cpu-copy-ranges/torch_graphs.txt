@@ -1,0 +1,13 @@
+new graph nodes= 12
+[11, 12, 255, 255, 255, 255, 255, 255, 3, 4, 5, 6, 255, 255, 255, 255, 255, 255, 255, 255, 29, 255, 255, 255, 255, 255, 255, 255, 255, 255]
+new graph nodes= 18
+[255, 12, 13, 255, 255, 255, 255, 4, 5, 6, 255, 255, 255, 255, 255, 255, 255, 255, 29, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255]
+new graph nodes= 14
+[255, 13, 14, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 5, 6, 7, 8, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255]
+Unsupported Data dependent operator
+  Explanation: Operator `aten._local_scalar_dense.default` has a non-Tensor output whose value is dependent on the data of Tensor inputs.
+  Hint: Enable tracing of data-dependent output operators with `torch._dynamo.config.capture_scalar_outputs = True`
+
+  Developer debug context: aten._local_scalar_dense.default
+
+ For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0033.html

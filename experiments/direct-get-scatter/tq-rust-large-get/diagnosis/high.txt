@@ -1,0 +1,18 @@
+env glibc.cpu.x86_rep_movsb_threshold=1048576 {54} 1 2.9.1 AVX512
+selected memcpy ('libc.so.6', '0x16d740')
+rep_movsb_threshold, stop, nt 1048576 79167488 79167488
+resolved memcpy ('libc.so.6', '0x16d740')
+uniform 0 madvise rust wall/user/sys/minflt [4.5070e+01 7.0100e+00 3.8980e+01 3.2769e+04]
+rust 386 [('libc.so.6', '0x16d9f6', 342), ('libc.so.6', '0x16d9fd', 10), ('libc.so.6', '0x101af7', 8), ('libc.so.6', '0x16d9db', 7), ('libc.so.6', '0x16d9e2', 6), ('libc.so.6', '0x16da11', 3), ('libc.so.6', '0x16d9e9', 3)]
+uniform 0 madvise torch wall/user/sys/minflt [4.8310e+01 1.0020e+01 4.0980e+01 3.2769e+04]
+torch 392 [('libtorch_cpu.so', '0x6c3e183', 343), ('libtorch_cpu.so', '0x6c3e189', 19), ('libtorch_cpu.so', '0x6c3e17e', 12), ('libc.so.6', '0x101af7', 8), ('libtorch_cpu.so', '0x6c3e18e', 5), ('libc.so.6', '0x97643', 1), ('python3.11', '0x114543', 1)]
+uniform 0 resident rust wall/user/sys/minflt [12.25 12.    0.    0.  ]
+uniform 0 resident torch wall/user/sys/minflt [17.24 17.    0.    0.  ]
+ragged 0 madvise rust wall/user/sys/minflt [4.6620e+01 7.0000e+00 3.8000e+01 3.2254e+04]
+ragged 0 madvise torch wall/user/sys/minflt [4.8590e+01 1.0000e+01 3.9000e+01 3.2254e+04]
+ragged 0 resident rust wall/user/sys/minflt [12.36 12.    0.    0.  ]
+ragged 0 resident torch wall/user/sys/minflt [16.33 16.    0.    0.  ]
+uniform 128 madvise rust wall/user/sys/minflt [4.6580e+01 7.0000e+00 3.9000e+01 3.2769e+04]
+uniform 128 madvise torch wall/user/sys/minflt [4.9880e+01 9.0000e+00 4.1000e+01 3.2769e+04]
+uniform 128 resident rust wall/user/sys/minflt [13.12 13.    0.    0.  ]
+uniform 128 resident torch wall/user/sys/minflt [17.23 17.    0.    0.  ]

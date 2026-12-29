@@ -1,0 +1,12 @@
+[package]
+name="tq-cp310-probe"
+version="0.1.0"
+edition="2024"
+[lib]
+name="copy_probe"
+crate-type=["cdylib"]
+[dependencies]
+pyo3={ version="=0.27.2",features=["abi3-py310"] }
+numpy="0.27"
+
+[workspace]
