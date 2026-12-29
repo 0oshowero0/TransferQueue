@@ -16,6 +16,13 @@ binding = "PyO3"
 args = ["--locked"]
 optional = true
 
+[[tool.setuptools-rust.ext-modules]]
+target = "transfer_queue._scatter"
+path = "crates/scatter-py/Cargo.toml"
+binding = "PyO3"
+args = ["--locked"]
+optional = true
+
 # -------------------------------
 # project (PEP 621 metadata)
 # -------------------------------

@@ -52,6 +52,7 @@ class OutputColumn:
     offsets: tuple[int, ...] | None = None
     group_size: int = 1
     buffer: np.ndarray = field(init=False, repr=False)
+    length_bounds: tuple[int, int] = field(init=False, default=(1, 1))
     _lock: Lock = field(default_factory=Lock, init=False, repr=False)
     _rows: tuple[torch.Tensor, ...] | None = field(default=None, init=False, repr=False)
 
@@ -59,6 +60,10 @@ class OutputColumn:
         # Workers and the caller each wrap these raw bytes in their own thread's PyTorch
         # context (avoiding cross-thread inference_mode errors without toggling global state).
         self.buffer = np.empty(math.prod(self.shape) * self.dtype.itemsize, dtype=np.uint8)
+        if self.offsets is not None:
+            # Share the longest row across SUs and reuse both bounds when wrapping the result.
+            lengths = [b - a for a, b in pairwise(self.offsets)]
+            self.length_bounds = min(lengths), max(lengths)
 
     def byte_rows(self) -> tuple[torch.Tensor, ...]:
         """Lazily split ``buffer`` into per-row 1-D ``uint8`` views when scatter is needed.
@@ -133,12 +138,11 @@ class OutputColumn:
             grouped = values.view(len(values) // self.group_size, self.group_size, -1)
             grouped[:, 1:].copy_(grouped[:, :1])
         if self.offsets is not None:
-            lengths = [b - a for a, b in pairwise(self.offsets)]
             return torch.nested.nested_tensor_from_jagged(
                 values,
                 offsets=torch.tensor(self.offsets, dtype=torch.int64, device="cpu"),
-                min_seqlen=min(lengths),
-                max_seqlen=max(lengths),
+                min_seqlen=self.length_bounds[0],
+                max_seqlen=self.length_bounds[1],
             )
         if values.ndim == 1:
             return values

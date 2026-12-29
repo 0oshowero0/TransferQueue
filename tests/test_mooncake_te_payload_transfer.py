@@ -26,7 +26,7 @@ import socket
 import threading
 import time
 import weakref
-from contextlib import contextmanager
+from contextlib import closing, contextmanager
 from pathlib import Path
 from types import SimpleNamespace
 from typing import Any
@@ -59,6 +59,7 @@ from transfer_queue.storage.payload_transfer import (
     RequestHeader,
     TransferError,
     TransferTimeout,
+    codec,
 )
 from transfer_queue.storage.payload_transfer import buffer_pool as bp
 from transfer_queue.storage.payload_transfer.codec import (
@@ -1233,7 +1234,7 @@ def test_codec_direct_destinations_coalescing_and_fallback():
         torch.empty((0,), dtype=torch.int64),
         torch.arange(10, 26, dtype=torch.int64),
     ]
-    # Shuffled variable-length rows (with empty rows) exercise _ScatterSpan and split_with_sizes_copy.
+    # Shuffled variable-length rows include an empty row between two scattered writes.
     src_scattered = [
         torch.arange(100, 119, dtype=torch.int64),
         torch.empty((0,), dtype=torch.int64),
@@ -1339,6 +1340,45 @@ def test_codec_direct_destinations_coalescing_and_fallback():
                     torch.testing.assert_close(g, e)
     finally:
         plan.close()
+
+
+@pytest.mark.parametrize(
+    "extension, threads, longest, expect_native",
+    [
+        pytest.param(False, 2, 4096, False, id="no-extension"),
+        pytest.param(True, 2, 4096, True, id="at-32KiB"),
+        pytest.param(True, 2, 4097, False, id="large-parallel"),
+        pytest.param(True, 1, 4097, True, id="large-serial"),
+    ],
+)
+def test_direct_get_scatter_dispatch(monkeypatch, extension, threads, longest, expect_native):
+    """Use one scatter strategy for the whole column, even when only the second SU has a wide row."""
+    if extension:
+        pytest.importorskip("transfer_queue._scatter")
+    else:
+        monkeypatch.setattr(codec, "_scatter", None)
+    monkeypatch.setattr(torch, "get_num_threads", lambda: threads)
+
+    # Each leading element spans two int32 values, so 4,096 elements occupy exactly 32 KiB.
+    rows = [torch.arange(2 * n, dtype=torch.int32).view(n, 2) + n for n in (0, 3, 5, 2, longest)]
+    schema = {"dtype": torch.int32, "per_sample_shapes": [tuple(row.shape) for row in rows]}
+    column = OutputColumn.allocate(schema, len(rows), 1)
+    assert column is not None
+    for positions in ((3, 0, 2), (4, 1)):
+        dest = DirectTensorDestination(column, positions)
+        with (
+            closing(prepare_payload_plan({"x": [rows[i] for i in positions]})) as plan,
+            patch.object(column, "byte_rows", wraps=column.byte_rows) as views,
+        ):
+            asm = PayloadAssembler(plan.layout, destinations={"x": dest})
+            data = memoryview(bytearray(plan.total_bytes))
+            plan.write_slice(data, 0, plan.total_bytes)
+            asm.consume_slice(data[:13].toreadonly(), 0, 13)
+            asm.consume_slice(data[13:], 13, plan.total_bytes - 13)
+            assert asm.finish_get({}, plan.total_bytes).direct_fields == {"x"}
+            assert views.called == (not expect_native)
+    for actual, expected in zip(column.finish().unbind(), rows, strict=True):
+        torch.testing.assert_close(actual, expected)
 
 
 def test_direct_get_nonpositive_batch_size():
@@ -1610,6 +1650,11 @@ async def test_manager_direct_get_e2e_fallbacks_and_retry(monkeypatch):
             torch.testing.assert_close(out_parsed["dense_2d"][i], dense_2d[i].mean(dim=0))
 
         # 4. Mid-stream disconnect: attempt 1 writes sentinel bytes in window 1; retry overwrites them cleanly.
+        # In this order su-1 owns output rows 0, 5 and 6, forcing scatter across windows.
+        retry_meta = BatchMeta(
+            global_indexes=order, partition_ids=["p0"] * batch_size, field_schema=dense_meta.field_schema
+        )
+        expected = dense_2d[order]
         packed_calls.clear()
         target_srv = srvs["su-1"]._server
         assert target_srv is not None
@@ -1632,9 +1677,9 @@ async def test_manager_direct_get_e2e_fallbacks_and_retry(monkeypatch):
             return await orig_expose(conn, lease_id, ready_msg, meta_version, deadline, confirm_grace_s)
 
         monkeypatch.setattr(target_srv, "_expose_and_wait_ack", _drop_before_second_window)
-        out_retry = await mgr.get_data(dense_meta)
+        out_retry = await mgr.get_data(retry_meta)
         assert dropped_once is True and su1_attempts == 2 and packed_calls == []
-        torch.testing.assert_close(out_retry["dense_2d"].to_padded_tensor(0), dense_2d)
+        torch.testing.assert_close(out_retry["dense_2d"].to_padded_tensor(0), expected)
 
         # The retry can also change to a slab. Bytes left in its old destination must be ignored.
         dropped_once, su1_attempts = False, 0
@@ -1646,11 +1691,11 @@ async def test_manager_direct_get_e2e_fallbacks_and_retry(monkeypatch):
             return res
 
         su1_hook[0] = _short_on_retry
-        mixed = await mgr.get_data(dense_meta)
+        mixed = await mgr.get_data(retry_meta)
         assert dropped_once and su1_attempts == 2 and packed_calls == [batch_size]
         for i, row in enumerate(mixed["dense_2d"].unbind()):
-            torch.testing.assert_close(row, dense_2d[i, :10] if i == 1 else dense_2d[i])
-        torch.testing.assert_close(out_retry["dense_2d"].to_padded_tensor(0), dense_2d)
+            torch.testing.assert_close(row, expected[i, :10] if i == 0 else expected[i])
+        torch.testing.assert_close(out_retry["dense_2d"].to_padded_tensor(0), expected)
     finally:
         if mgr is not None:
             mgr.close()

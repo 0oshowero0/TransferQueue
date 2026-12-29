@@ -59,7 +59,9 @@ jobs:
           python -m pip install "${wheels[0]}[test]"
           cd "$RUNNER_TEMP"
           python -c 'from transfer_queue._controller_engine import ControllerEngine'
-          python -m pytest -q --import-mode=importlib "$GITHUB_WORKSPACE/tests/test_rust_controller.py"
+          python -c 'from transfer_queue._scatter import scatter'
+          python -m pytest -q --import-mode=importlib "$GITHUB_WORKSPACE/tests/test_rust_controller.py" \
+            "$GITHUB_WORKSPACE/tests/test_native_scatter.py"
       - uses: actions/upload-artifact@v4
         with:
           name: wheel-${{ matrix.arch }}
@@ -97,6 +99,8 @@ jobs:
               "requirements.txt",
               "crates/controller/Cargo.toml",
               "crates/controller-py/Cargo.toml",
+              "crates/scatter-py/Cargo.toml",
+              "crates/scatter-py/src/lib.rs",
               "transfer_queue/config.yaml",
               "transfer_queue/version/version",
           }
@@ -121,6 +125,7 @@ jobs:
           PATH="$clean_path" python -m pip install "${sdists[0]}"
           cd "$RUNNER_TEMP"
           python -c 'import transfer_queue as tq; print(tq.__version__)'
+          python -c 'import importlib.util; assert importlib.util.find_spec("transfer_queue._scatter") is None'
           python -c '
           try:
               import transfer_queue._controller_engine

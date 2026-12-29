@@ -31,6 +31,7 @@ from __future__ import annotations
 import bisect
 import math
 from collections.abc import Mapping
+from dataclasses import dataclass
 from typing import Any, TypedDict
 
 import numpy as np
@@ -39,6 +40,15 @@ import torch
 from transfer_queue.storage.payload_transfer.base import DirectTensorDestination, PayloadReply
 from transfer_queue.utils import serial_utils
 from transfer_queue.utils.tensor_utils import JaggedColumn
+
+try:
+    from transfer_queue._scatter import scatter as _scatter
+except ImportError:
+    _scatter = None
+
+# Keep Torch's intra-op parallelism for rows larger than its default 32K-element
+# TensorIterator grain size. Scatter views are uint8, so each element is one byte.
+_PARALLEL_ROW_BYTES = 32 * 1024
 
 # Target contiguous slab size when reconstructing homogeneous tensor lists on the receiver.
 # Keeps whole rows intact while bounding memory pinned if a subset of rows is later cleared.
@@ -139,14 +149,24 @@ def _copy_into_strided_u8(
         _copy_into_tensor_u8(target_2d[row_idx], 0, src_b, src_off + pos, tail)
 
 
-class _ScatterSpan:
+@dataclass(slots=True)
+class _IndexedScatter:
+    """Exclusive stream ends and byte offsets into the shared output column."""
+
+    buffer: np.ndarray
+    row_ends: list[int]
+    dst_offsets: list[int]
+
+
+@dataclass(slots=True)
+class _TorchScatter:
     """Single-span scatter target backed by pre-sliced non-empty 1-D contiguous ``uint8`` row views."""
 
-    __slots__ = ("u8_rows", "row_ends")
+    u8_rows: list[torch.Tensor]
+    row_ends: list[int]
 
-    def __init__(self, u8_rows: list[torch.Tensor], row_ends: list[int]) -> None:
-        self.u8_rows = u8_rows
-        self.row_ends = row_ends
+
+_ScatterSpan = _IndexedScatter | _TorchScatter
 
 
 def _copy_into_scatter_u8(
@@ -156,8 +176,12 @@ def _copy_into_scatter_u8(
     src_off: int,
     length: int,
 ) -> None:
-    """Copy ``length`` bytes from ``src_b[src_off:]`` into scattered 1-D ``uint8`` row views."""
+    """Scatter one slice, including any partial first and last rows."""
     if length <= 0:
+        return
+    if isinstance(target, _IndexedScatter):
+        src = np.frombuffer(src_b, dtype=np.uint8, count=length, offset=src_off)
+        _scatter(src, target.buffer, target.row_ends, target.dst_offsets, dst_off)
         return
     u8_rows = target.u8_rows
     row_ends = target.row_ends
@@ -462,16 +486,23 @@ def _bind_destination_rows(
         return flat[offsets[start] * unit_bytes : offsets[stop] * unit_bytes]
 
     # General path: arbitrary shuffled, reverse-range, or multi-SU ragged positions via batched scatter.
-    views = column.byte_rows()
-    rows, ends = [], []
+    max_row_bytes = column.length_bounds[1] * unit_bytes
+    indexed = _scatter is not None and (max_row_bytes <= _PARALLEL_ROW_BYTES or torch.get_num_threads() == 1)
+    views = None if indexed else column.byte_rows()
+    rows, ends, starts = [], [], []
     cursor = 0
     for i in positions:
         lo, hi = (i, i + 1) if offsets is None else (offsets[i], offsets[i + 1])
         if hi > lo:
-            rows.append(views[i])
+            if views is None:
+                starts.append(lo * unit_bytes)
+            else:
+                rows.append(views[i])
             cursor += (hi - lo) * unit_bytes
             ends.append(cursor)
-    return _ScatterSpan(rows, ends)
+    if indexed:
+        return _IndexedScatter(column.buffer, ends, starts)
+    return _TorchScatter(rows, ends)
 
 
 class PayloadAssembler:
