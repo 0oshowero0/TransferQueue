@@ -4,6 +4,8 @@
 
 [Ordered and shuffled writes](writes.png) · [GET by round](get.png) · [4,992 timed calls](calls.csv) · [237 comparisons](summary.csv)
 
+[Why the 7.5 GiB shuffled PUT reached 15×](dense-put/README.md) · [64 additional PUT calls](dense-put/put.csv)
+
 ## What the measurements cover
 
 Each of two hosts ran eight storage units (SUs), four per NUMA node, with four physical cores and four PyTorch threads per SU. The writer ran on host A and the reader on host B. Both accessed eight local and eight remote SUs. The experiment separated the physical cores of the SUs, controller, client copy workers and other client threads and avoided SMT siblings. The controller used Rust. The CPU workloads ran under Python 3.12.3, PyTorch 2.15.0 and Ray 2.60.1.
