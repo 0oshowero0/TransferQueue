@@ -4,6 +4,7 @@ Pull requests link to files in this branch by commit ID. Keep `pr-assets` when d
 
 | Experiment | Data |
 | --- | --- |
+| [RDMA write selection](rdma-write-selection) | [Timed calls](rdma-write-selection/calls.csv) · [Summary](rdma-write-selection/summary.csv) |
 | [RDMA window copies](rdma-window-copy) | [Timed calls](rdma-window-copy/calls.csv) · [Summary](rdma-window-copy/summary.csv) |
 | [SimpleStorage UPDATE replies](simple-storage-update-replies) | [Writer replay](simple-storage-update-replies/writer.csv) · [Sender encoding](simple-storage-update-replies/sender.csv) |
 | [SimpleStorage callback encoding](simple-storage-callbacks/boundary) | [Local replay](simple-storage-callbacks/boundary/samples.csv) · [Summary](simple-storage-callbacks/boundary/summary.csv) |
