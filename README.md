@@ -4,6 +4,8 @@ Pull requests link to files in this branch by commit ID. Keep `pr-assets` when d
 
 | Experiment | Data |
 | --- | --- |
+| [KV clear](kv-mark-clearing) | [Latency](kv-mark-clearing/latency.csv) · [Client allocations and messages](kv-mark-clearing/allocations.csv) · [Summary](kv-mark-clearing/summary.csv) |
+| [Rust Controller indexes](rust-controller-indexes) | [Registration and RSS](rust-controller-indexes/registration.csv) · [Summary](rust-controller-indexes/summary.csv) |
 | [RDMA write selection](rdma-write-selection) | [Timed calls](rdma-write-selection/calls.csv) · [Summary](rdma-write-selection/summary.csv) |
 | [RDMA window copies](rdma-window-copy) | [Timed calls](rdma-window-copy/calls.csv) · [Summary](rdma-window-copy/summary.csv) |
 | [SimpleStorage UPDATE replies](simple-storage-update-replies) | [Writer replay](simple-storage-update-replies/writer.csv) · [Sender encoding](simple-storage-update-replies/sender.csv) |

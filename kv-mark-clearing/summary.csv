@@ -1,0 +1,5 @@
+keys,shape,main_ms,pr_ms,ms_reduction_pct,main_client_peak_bytes,pr_client_peak_bytes,client_peak_bytes_reduction_pct,main_combined_bytes,pr_combined_bytes,combined_bytes_reduction_pct
+128,Uniform,0.7224,0.4556,36.932,92768,49474,46.669,9534,6404,32.83
+128,Jagged,1.296,0.7253,44.035,313194,115492,63.124,25434,14354,43.564
+8192,Uniform,11.9704,8.5193,28.83,5319290,2732860,48.624,500928,344837,31.16
+8192,Jagged,57.2588,34.882,39.08,25698505,12874564,49.902,1484508,836627,43.643
