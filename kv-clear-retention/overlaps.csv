@@ -1,0 +1,95 @@
+controller,version,case,clear_data_calls,units,index_hits,unique_indexes,max_calls_per_index,a_index,b_index,c_index,b_listed,b_stored,b_get_verified,completed_counts
+Python,main,late_key_then_key,2,1,2,1,2,0,0,1,True,False,False,
+Python,main,late_field_then_key,2,1,2,1,2,0,0,1,True,False,False,
+Python,main,late_partition_then_key,2,1,2,1,2,0,0,1,True,False,False,
+Python,main,late_sample_then_key,2,1,2,1,2,0,0,1,True,False,False,
+Python,main,duplicate_key_in_one_call,1,1,1,1,1,,,,,,,
+Python,main,sequential_key_second,0,0,0,0,0,,,,,,,
+Python,main,field_first_with_other_rows,1,1,1,1,1,,,,,,,
+Python,main,sequential_field_second_with_other_rows,1,1,1,1,1,,,,,,,
+Python,main,inflight_key,32,16,64,32,2,,,,,,,
+Python,main,sequential_key_again,0,0,0,0,0,,,,,,,
+Python,main,inflight_partition,32,16,64,32,2,,,,,,,
+Python,main,sequential_partition_again,0,0,0,0,0,,,,,,,
+Python,main,inflight_sample,32,16,64,32,2,,,,,,,
+Python,main,sequential_sample_again,0,0,0,0,0,,,,,,,
+Python,main,inflight_field,32,16,32,16,2,,,,,,,
+Python,main,sequential_field_again,16,16,16,16,1,,,,,,,
+Python,main,inflight_public,32,16,64,32,2,,,,,,,
+Python,main,sequential_public_again,0,0,0,0,0,,,,,,,
+Python,main,overlap_after_su_before_finish,32,16,64,32,2,,,,,,,
+Python,main,sequential_partition_first,16,16,32,32,1,,,,,,,
+Python,main,sequential_partition_second,0,0,0,0,0,,,,,,,
+Python,PR,late_key_then_key,2,1,2,1,2,0,1,0,True,True,True,1 0
+Python,PR,late_field_then_key,2,1,2,1,2,0,1,0,True,True,True,1 0
+Python,PR,late_partition_then_key,2,1,2,1,2,0,1,0,True,True,True,1 0
+Python,PR,late_sample_then_key,2,1,2,1,2,0,1,0,True,True,True,1 0
+Python,PR,duplicate_key_in_one_call,1,1,1,1,1,,,,,,,1
+Python,PR,sequential_key_second,0,0,0,0,0,,,,,,,
+Python,PR,field_first_with_other_rows,1,1,1,1,1,,,,,,,0
+Python,PR,sequential_field_second_with_other_rows,0,0,0,0,0,,,,,,,
+Python,PR,inflight_key,32,16,64,32,2,,,,,,,32 0
+Python,PR,replay_finish_key,0,0,0,0,0,,,,,,,0
+Python,PR,sequential_key_again,0,0,0,0,0,,,,,,,
+Python,PR,inflight_partition,32,16,64,32,2,,,,,,,32 0
+Python,PR,replay_finish_partition,0,0,0,0,0,,,,,,,0
+Python,PR,sequential_partition_again,0,0,0,0,0,,,,,,,
+Python,PR,inflight_sample,32,16,64,32,2,,,,,,,32 0
+Python,PR,replay_finish_sample,0,0,0,0,0,,,,,,,0
+Python,PR,sequential_sample_again,0,0,0,0,0,,,,,,,
+Python,PR,inflight_field,16,16,16,16,1,,,,,,,0
+Python,PR,replay_finish_field,0,0,0,0,0,,,,,,,0
+Python,PR,sequential_field_again,0,0,0,0,0,,,,,,,
+Python,PR,inflight_public,32,16,64,32,2,,,,,,,32 0
+Python,PR,replay_finish_public,0,0,0,0,0,,,,,,,0
+Python,PR,sequential_public_again,0,0,0,0,0,,,,,,,
+Python,PR,overlap_after_su_before_finish,32,16,64,32,2,,,,,,,32 0
+Python,PR,sequential_partition_first,16,16,32,32,1,,,,,,,32
+Python,PR,sequential_partition_second,0,0,0,0,0,,,,,,,
+Rust,main,late_key_then_key,2,1,2,1,2,0,0,1,True,False,False,
+Rust,main,late_field_then_key,2,1,2,1,2,0,0,1,True,False,False,
+Rust,main,late_partition_then_key,2,1,2,1,2,0,0,1,True,False,False,
+Rust,main,late_sample_then_key,2,1,2,1,2,0,0,1,True,False,False,
+Rust,main,duplicate_key_in_one_call,1,1,1,1,1,,,,,,,
+Rust,main,sequential_key_second,0,0,0,0,0,,,,,,,
+Rust,main,field_first_with_other_rows,1,1,1,1,1,,,,,,,
+Rust,main,sequential_field_second_with_other_rows,1,1,1,1,1,,,,,,,
+Rust,main,inflight_key,32,16,64,32,2,,,,,,,
+Rust,main,sequential_key_again,0,0,0,0,0,,,,,,,
+Rust,main,inflight_partition,32,16,64,32,2,,,,,,,
+Rust,main,sequential_partition_again,0,0,0,0,0,,,,,,,
+Rust,main,inflight_sample,32,16,64,32,2,,,,,,,
+Rust,main,sequential_sample_again,0,0,0,0,0,,,,,,,
+Rust,main,inflight_field,32,16,32,16,2,,,,,,,
+Rust,main,sequential_field_again,16,16,16,16,1,,,,,,,
+Rust,main,inflight_public,32,16,64,32,2,,,,,,,
+Rust,main,sequential_public_again,0,0,0,0,0,,,,,,,
+Rust,main,overlap_after_su_before_finish,32,16,64,32,2,,,,,,,
+Rust,main,sequential_partition_first,16,16,32,32,1,,,,,,,
+Rust,main,sequential_partition_second,0,0,0,0,0,,,,,,,
+Rust,PR,late_key_then_key,2,1,2,1,2,0,1,0,True,True,True,1 0
+Rust,PR,late_field_then_key,2,1,2,1,2,0,1,0,True,True,True,1 0
+Rust,PR,late_partition_then_key,2,1,2,1,2,0,1,0,True,True,True,1 0
+Rust,PR,late_sample_then_key,2,1,2,1,2,0,1,0,True,True,True,1 0
+Rust,PR,duplicate_key_in_one_call,1,1,1,1,1,,,,,,,1
+Rust,PR,sequential_key_second,0,0,0,0,0,,,,,,,
+Rust,PR,field_first_with_other_rows,1,1,1,1,1,,,,,,,0
+Rust,PR,sequential_field_second_with_other_rows,0,0,0,0,0,,,,,,,
+Rust,PR,inflight_key,32,16,64,32,2,,,,,,,32 0
+Rust,PR,replay_finish_key,0,0,0,0,0,,,,,,,0
+Rust,PR,sequential_key_again,0,0,0,0,0,,,,,,,
+Rust,PR,inflight_partition,32,16,64,32,2,,,,,,,32 0
+Rust,PR,replay_finish_partition,0,0,0,0,0,,,,,,,0
+Rust,PR,sequential_partition_again,0,0,0,0,0,,,,,,,
+Rust,PR,inflight_sample,32,16,64,32,2,,,,,,,32 0
+Rust,PR,replay_finish_sample,0,0,0,0,0,,,,,,,0
+Rust,PR,sequential_sample_again,0,0,0,0,0,,,,,,,
+Rust,PR,inflight_field,16,16,16,16,1,,,,,,,0
+Rust,PR,replay_finish_field,0,0,0,0,0,,,,,,,0
+Rust,PR,sequential_field_again,0,0,0,0,0,,,,,,,
+Rust,PR,inflight_public,32,16,64,32,2,,,,,,,32 0
+Rust,PR,replay_finish_public,0,0,0,0,0,,,,,,,0
+Rust,PR,sequential_public_again,0,0,0,0,0,,,,,,,
+Rust,PR,overlap_after_su_before_finish,32,16,64,32,2,,,,,,,32 0
+Rust,PR,sequential_partition_first,16,16,32,32,1,,,,,,,32
+Rust,PR,sequential_partition_second,0,0,0,0,0,,,,,,,

@@ -4,6 +4,7 @@ Pull requests link to files in this branch by commit ID. Keep `pr-assets` when d
 
 | Experiment | Data |
 | --- | --- |
+| [Overlapping clears and index reuse](kv-clear-retention) | [Partition clears](kv-clear-retention/trials.csv) · [Summary](kv-clear-retention/summary.csv) · [Concurrent and repeated clears](kv-clear-retention/overlaps.csv) |
 | [KV GET field selection](kv-select-fields) | [Individual GETs](kv-select-fields/rounds.csv) · [Summary](kv-select-fields/summary.csv) |
 | [KV clear](kv-mark-clearing) | [Latency](kv-mark-clearing/latency.csv) · [Client allocations and messages](kv-mark-clearing/allocations.csv) · [Summary](kv-mark-clearing/summary.csv) |
 | [Rust Controller indexes](rust-controller-indexes) | [Registration and RSS](rust-controller-indexes/registration.csv) · [Summary](rust-controller-indexes/summary.csv) |
